@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "models": [
   {
    "id": "inclusionai/lingsante-3.1-air-vl",
@@ -729,7 +729,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.15,
-   "outPrice": 0.47,
+   "outPrice": 0.45,
    "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video..."
   },
@@ -1916,7 +1916,7 @@
    "created": 1786452751,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.07,
+   "inPrice": 0.05,
    "outPrice": 0.2,
    "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
@@ -2025,7 +2025,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.0456,
-   "outPrice": 0.3,
+   "outPrice": 0.27,
    "context": 1048576,
    "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows...."
   },
@@ -2504,8 +2504,8 @@
    "created": 1781631930,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.62,
-   "outPrice": 2.42,
+   "inPrice": 0.007,
+   "outPrice": 6.8,
    "context": 1048576,
    "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,..."
   },
@@ -2888,8 +2888,8 @@
    "created": 1777318428,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.1824,
-   "outPrice": 11.0055,
+   "inPrice": 0.1453,
+   "outPrice": 12.2894,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Kimi family."
   },
@@ -3020,8 +3020,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.5933,
-   "outPrice": 1.5228,
+   "inPrice": 0.89,
+   "outPrice": 1.5069,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -4856,8 +4856,8 @@
    "created": 1748455170,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.571,
-   "outPrice": 2.286,
+   "inPrice": 0.5,
+   "outPrice": 2.18,
    "context": 163840,
    "description": "May 28th update to the [original DeepSeek R1](/deepseek/deepseek-r1) Performance on par with [OpenAI o1](/openai/o1), but open-sourced and with fully open reasoning tokens. It's 671B parameters in size, with 37B active..."
   },
@@ -5072,8 +5072,8 @@
    "created": 1741905510,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.1,
+   "inPrice": 0.04,
+   "outPrice": 0.05,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
