@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "models": [
   {
    "id": "inclusionai/lingsante-3.1-air-vl",
@@ -584,8 +584,8 @@
    "created": 1792778188,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.2403,
-   "outPrice": 8.4023,
+   "inPrice": 0.253,
+   "outPrice": 8.8,
    "context": 1048576,
    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
   },
@@ -1916,7 +1916,7 @@
    "created": 1786452751,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
+   "inPrice": 0.07,
    "outPrice": 0.2,
    "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
@@ -2601,7 +2601,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.5,
-   "outPrice": 2.2,
+   "outPrice": 2.15,
    "context": 262144,
    "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it..."
   },
@@ -3380,8 +3380,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.085,
-   "outPrice": 0.125,
+   "inPrice": 0.078,
+   "outPrice": 0.114,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -4544,8 +4544,8 @@
    "created": 1754414229,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.03,
-   "outPrice": 0.13,
+   "inPrice": 0.075,
+   "outPrice": 0.3,
    "context": 131072,
    "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for..."
   },
@@ -4704,18 +4704,6 @@
    "outPrice": 0.8,
    "context": 262144,
    "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,..."
-  },
-  {
-   "id": "moonshotai/kimi-k2",
-   "name": "MoonshotAI: Kimi K2 0711",
-   "lab": "Moonshot",
-   "created": 1752263252,
-   "firstSeen": "2026-11-26",
-   "major": true,
-   "inPrice": 0.57,
-   "outPrice": 2.3,
-   "context": 131072,
-   "description": "Kimi K2 Instruct is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It is optimized for..."
   },
   {
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
