@@ -1,6 +1,66 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "models": [
+  {
+   "id": "~google/gemini-hydrogen-latest",
+   "name": "Google: Gemini Hydrogen Latest",
+   "lab": "~google",
+   "created": 1796076157,
+   "firstSeen": "2026-12-01",
+   "major": false,
+   "inPrice": 1.5,
+   "outPrice": 7.5,
+   "context": 1048576,
+   "description": "This model always redirects to the latest model in the Gemini Hydrogen family."
+  },
+  {
+   "id": "~google/gemini-carbon-latest",
+   "name": "Google: Gemini Carbon Latest",
+   "lab": "~google",
+   "created": 1796076156,
+   "firstSeen": "2026-12-01",
+   "major": false,
+   "inPrice": 2.0,
+   "outPrice": 10.0,
+   "context": 1048576,
+   "description": "This model always redirects to the latest model in the Gemini Carbon family."
+  },
+  {
+   "id": "~google/gemini-neon-latest",
+   "name": "Google: Gemini Neon Latest",
+   "lab": "~google",
+   "created": 1796075579,
+   "firstSeen": "2026-12-01",
+   "major": false,
+   "inPrice": 3.0,
+   "outPrice": 15.0,
+   "context": 1048576,
+   "description": "This model always redirects to the latest model in the Gemini Neon family."
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest",
+   "name": "MoonshotAI: Kimi Pro Latest",
+   "lab": "~moonshotai",
+   "created": 1796047803,
+   "firstSeen": "2026-12-01",
+   "major": false,
+   "inPrice": 0.2403,
+   "outPrice": 8.1523,
+   "context": 1048576,
+   "description": "This model always redirects to the latest model in the Kimi Pro family."
+  },
+  {
+   "id": "stepfun/step-5",
+   "name": "StepFun: Step 5",
+   "lab": "stepfun",
+   "created": 1796019325,
+   "firstSeen": "2026-12-01",
+   "major": false,
+   "inPrice": 1.0,
+   "outPrice": 2.7,
+   "context": 1000000,
+   "description": "Step 5 is StepFun\u2019s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it..."
+  },
   {
    "id": "inclusionai/lingsante-3.1-air-vl",
    "name": "inclusionAI: LingSante 3.1 Air VL",
@@ -12,6 +72,18 @@
    "outPrice": 0.18,
    "context": 131072,
    "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab..."
+  },
+  {
+   "id": "inclusionai/ling-3.2-air",
+   "name": "inclusionAI: Ling 3.2 Air",
+   "lab": "inclusionai",
+   "created": 1795589560,
+   "firstSeen": "2026-12-01",
+   "major": false,
+   "inPrice": 0.5,
+   "outPrice": 1.0,
+   "context": 262144,
+   "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture..."
   },
   {
    "id": "upstage/solar-mini-4-5",
@@ -212,8 +284,8 @@
    "created": 1794838706,
    "firstSeen": "2026-11-16",
    "major": false,
-   "inPrice": 0.035,
-   "outPrice": 0.1405,
+   "inPrice": 0.07,
+   "outPrice": 0.281,
    "context": 1048576,
    "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent..."
   },
@@ -312,18 +384,6 @@
    "outPrice": 5.0,
    "context": 1048576,
    "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode..."
-  },
-  {
-   "id": "nex-agi/nex-n2.6",
-   "name": "Nex AGI: Nex-N2.6",
-   "lab": "nex-agi",
-   "created": 1794282379,
-   "firstSeen": "2026-11-10",
-   "major": false,
-   "inPrice": 0.12,
-   "outPrice": 0.4,
-   "context": 262144,
-   "description": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with..."
   },
   {
    "id": "thinkingmachines/inkling-2-small",
@@ -620,8 +680,8 @@
    "created": 1792379569,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.075,
-   "outPrice": 0.3,
+   "inPrice": 0.15,
+   "outPrice": 0.6,
    "context": 1048576,
    "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,..."
   },
@@ -632,8 +692,8 @@
    "created": 1792225624,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.15,
-   "outPrice": 0.6,
+   "inPrice": 0.02,
+   "outPrice": 0.2,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
   },
@@ -668,7 +728,7 @@
    "created": 1792160499,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.3,
+   "inPrice": 0.25,
    "outPrice": 1.0,
    "context": 1048576,
    "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a..."
@@ -684,30 +744,6 @@
    "outPrice": 0.13,
    "context": 262144,
    "description": "Ternary Bonsai 2 9B is PrismML\u2019s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient..."
-  },
-  {
-   "id": "moondream/moondream3-preview",
-   "name": "Moondream: Moondream 3 Preview",
-   "lab": "moondream",
-   "created": 1792102385,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.3,
-   "outPrice": 2.5,
-   "context": 32000,
-   "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with..."
-  },
-  {
-   "id": "moondream/moondream3.1-9b-a2b",
-   "name": "Moondream: Moondream 3.1",
-   "lab": "moondream",
-   "created": 1792102373,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.3,
-   "outPrice": 2.5,
-   "context": 32000,
-   "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and..."
   },
   {
    "id": "meta/muse-spark-open",
@@ -729,7 +765,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.15,
-   "outPrice": 0.45,
+   "outPrice": 0.47,
    "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video..."
   },
@@ -838,7 +874,7 @@
    "major": false,
    "inPrice": 1.0,
    "outPrice": 2.7,
-   "context": 1000000,
+   "context": 262144,
    "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional..."
   },
   {
@@ -1328,8 +1364,8 @@
    "created": 1789399150,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.036,
-   "outPrice": 0.5,
+   "inPrice": 0.02,
+   "outPrice": 0.2,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Flash family."
   },
@@ -1464,30 +1500,6 @@
    "outPrice": 0.15,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
-  },
-  {
-   "id": "nex-agi/nex-n2.5-mini",
-   "name": "Nex AGI: Nex-N2.5-Mini",
-   "lab": "nex-agi",
-   "created": 1788890061,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.025,
-   "outPrice": 0.1,
-   "context": 262144,
-   "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file..."
-  },
-  {
-   "id": "nex-agi/nex-n2.5-pro",
-   "name": "Nex AGI: Nex-N2.5-Pro",
-   "lab": "nex-agi",
-   "created": 1788890050,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.075,
-   "outPrice": 0.25,
-   "context": 262144,
-   "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file..."
   },
   {
    "id": "openai/gpt-6-astra",
@@ -1652,8 +1664,8 @@
    "created": 1787897375,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.7506,
-   "outPrice": 2.2509,
+   "inPrice": 0.834,
+   "outPrice": 2.501,
    "context": 1048576,
    "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that..."
   },
@@ -1688,8 +1700,8 @@
    "created": 1787752741,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.15,
-   "outPrice": 0.5,
+   "inPrice": 0.0356,
+   "outPrice": 0.0815,
    "context": 1048576,
    "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while..."
   },
@@ -1760,8 +1772,8 @@
    "created": 1787151053,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0699,
-   "outPrice": 1.4,
+   "inPrice": 0.0698,
+   "outPrice": 1.32,
    "context": 1048576,
    "description": "This model always redirects to the latest GLM model from Z.ai."
   },
@@ -1880,8 +1892,8 @@
    "created": 1786549364,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0999,
-   "outPrice": 5.0,
+   "inPrice": 0.111,
+   "outPrice": 4.3,
    "context": 1048576,
    "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro."
   },
@@ -1982,18 +1994,6 @@
    "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon..."
   },
   {
-   "id": "inclusionai/ling-3.0-tiny",
-   "name": "inclusionAI: Ling 3.0 Tiny",
-   "lab": "inclusionai",
-   "created": 1786034890,
-   "firstSeen": "2026-11-05",
-   "major": false,
-   "inPrice": 0.015,
-   "outPrice": 0.045,
-   "context": 262144,
-   "description": "Ling 3.0 Tiny is a mixture-of-experts model from InclusionAI, with 1.3B active parameters out of 7.9B total. It is designed for responsive agents, instruction following, and multi-turn conversations, with switchable..."
-  },
-  {
    "id": "meta/muse-spark-1.2",
    "name": "Meta: Muse Spark 1.2",
    "lab": "Meta",
@@ -2012,8 +2012,8 @@
    "created": 1785606009,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0453,
-   "outPrice": 0.136,
+   "inPrice": 0.0456,
+   "outPrice": 0.27,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family."
   },
@@ -2420,8 +2420,8 @@
    "created": 1783344048,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0825,
-   "outPrice": 0.33,
+   "inPrice": 0.132,
+   "outPrice": 0.528,
    "context": 262144,
    "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:..."
   },
@@ -2505,19 +2505,7 @@
    "firstSeen": "2026-10-24",
    "major": true,
    "inPrice": 0.007,
-   "outPrice": 6.8,
-   "context": 1048576,
-   "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,..."
-  },
-  {
-   "id": "z-ai/glm-5.2:batch",
-   "name": "Z.ai: GLM 5.2 (batch)",
-   "lab": "Z.ai",
-   "created": 1781631930,
-   "firstSeen": "2026-11-16",
-   "major": false,
-   "inPrice": 0.322,
-   "outPrice": 0.989,
+   "outPrice": 5.8,
    "context": 1048576,
    "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,..."
   },
@@ -2540,8 +2528,8 @@
    "created": 1781266361,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.6,
-   "outPrice": 3.0,
+   "inPrice": 0.63,
+   "outPrice": 3.5,
    "context": 262144,
    "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts..."
   },
@@ -2580,18 +2568,6 @@
    "outPrice": 25.0,
    "context": 1000000,
    "description": "Claude Fable 5 is a Mythos-class model from Anthropic, built for autonomous knowledge work and coding. It supports text, image, and file inputs with text output, with reasoning support and..."
-  },
-  {
-   "id": "nvidia/nemotron-3.5-content-safety",
-   "name": "NVIDIA: Nemotron 3.5 Content Safety",
-   "lab": "nvidia",
-   "created": 1780581864,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.2,
-   "outPrice": 0.2,
-   "context": 131072,
-   "description": "NVIDIA Nemotron 3.5 Content Safety is a compact 4B-parameter multimodal guardrail model from NVIDIA, fine-tuned from Google Gemma-3-4B. It moderates both inputs to and responses from LLMs and VLMs, accepting..."
   },
   {
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -3020,8 +2996,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.89,
-   "outPrice": 1.5069,
+   "inPrice": 0.8882,
+   "outPrice": 1.5082,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3128,8 +3104,8 @@
    "created": 1775227989,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0675,
-   "outPrice": 0.225,
+   "inPrice": 0.0765,
+   "outPrice": 0.255,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3380,8 +3356,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.078,
-   "outPrice": 0.114,
+   "inPrice": 0.085,
+   "outPrice": 0.125,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -3776,8 +3752,8 @@
    "created": 1766378014,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.6,
-   "outPrice": 2.2,
+   "inPrice": 0.4,
+   "outPrice": 1.75,
    "context": 204800,
    "description": "GLM-4.7 is Z.ai\u2019s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while..."
   },
@@ -4294,18 +4270,6 @@
    "major": true,
    "inPrice": 3.0,
    "outPrice": 15.0,
-   "context": 1000000,
-   "description": "Claude Sonnet 4.5 is Anthropic\u2019s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with..."
-  },
-  {
-   "id": "anthropic/claude-sonnet-4.5:batch",
-   "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-   "lab": "Anthropic",
-   "created": 1759161676,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 1.5,
-   "outPrice": 7.5,
    "context": 1000000,
    "description": "Claude Sonnet 4.5 is Anthropic\u2019s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with..."
   },
@@ -5060,8 +5024,8 @@
    "created": 1741905510,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.04,
-   "outPrice": 0.05,
+   "inPrice": 0.05,
+   "outPrice": 0.1,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
@@ -5109,7 +5073,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.08,
-   "outPrice": 0.16,
+   "outPrice": 0.45,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
