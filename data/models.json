@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "models": [
+  {
+   "id": "z-ai/glm-5.4",
+   "name": "Z.ai: GLM 5.4",
+   "lab": "Z.ai",
+   "created": 1796186836,
+   "firstSeen": "2026-12-02",
+   "major": true,
+   "inPrice": 1.4,
+   "outPrice": 4.4,
+   "context": 1048576,
+   "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities."
+  },
+  {
+   "id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "lab": "amazon",
+   "created": 1796147413,
+   "firstSeen": "2026-12-02",
+   "major": false,
+   "inPrice": 1.0,
+   "outPrice": 3.0,
+   "context": 1048576,
+   "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
+  },
+  {
+   "id": "scaledown/toolcall:free",
+   "name": "ScaleDown: Toolcall (free)",
+   "lab": "scaledown",
+   "created": 1796133865,
+   "firstSeen": "2026-12-02",
+   "major": false,
+   "inPrice": 0.0,
+   "outPrice": 0.0,
+   "context": 1000000,
+   "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool..."
+  },
   {
    "id": "~google/gemini-hydrogen-latest",
    "name": "Google: Gemini Hydrogen Latest",
@@ -20,8 +56,8 @@
    "created": 1796076156,
    "firstSeen": "2026-12-01",
    "major": false,
-   "inPrice": 2.0,
-   "outPrice": 10.0,
+   "inPrice": 4.0,
+   "outPrice": 20.0,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Gemini Carbon family."
   },
@@ -87,7 +123,7 @@
   },
   {
    "id": "upstage/solar-mini-4-5",
-   "name": "Upstage: Solar Mini 4.5 (Preview)",
+   "name": "Upstage: Solar Mini 4.5",
    "lab": "upstage",
    "created": 1795562304,
    "firstSeen": "2026-11-25",
@@ -116,8 +152,8 @@
    "created": 1795456634,
    "firstSeen": "2026-11-24",
    "major": false,
-   "inPrice": 0.5,
-   "outPrice": 1.0,
+   "inPrice": 0.25,
+   "outPrice": 0.5,
    "context": 1048576,
    "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher..."
   },
@@ -302,18 +338,6 @@
    "description": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default...."
   },
   {
-   "id": "inclusionai/ling-3.2-flash",
-   "name": "inclusionAI: Ling 3.2 Flash",
-   "lab": "inclusionai",
-   "created": 1794591958,
-   "firstSeen": "2026-11-27",
-   "major": false,
-   "inPrice": 0.3,
-   "outPrice": 0.9,
-   "context": 1048576,
-   "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can..."
-  },
-  {
    "id": "google/gemini-4-hydrogen",
    "name": "Google: Gemini 4 Hydrogen",
    "lab": "Google",
@@ -368,8 +392,8 @@
    "created": 1794326871,
    "firstSeen": "2026-11-10",
    "major": true,
-   "inPrice": 2.0,
-   "outPrice": 10.0,
+   "inPrice": 4.0,
+   "outPrice": 20.0,
    "context": 1048576,
    "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode..."
   },
@@ -380,8 +404,8 @@
    "created": 1794326871,
    "firstSeen": "2026-11-10",
    "major": false,
-   "inPrice": 1.0,
-   "outPrice": 5.0,
+   "inPrice": 2.0,
+   "outPrice": 10.0,
    "context": 1048576,
    "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode..."
   },
@@ -574,18 +598,6 @@
    "major": false,
    "inPrice": 0.07,
    "outPrice": 0.5,
-   "context": 1048576,
-   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data..."
-  },
-  {
-   "id": "particle-ai/particle-1:free",
-   "name": "Particle AI: Particle-1 (free)",
-   "lab": "particle-ai",
-   "created": 1793207893,
-   "firstSeen": "2026-11-13",
-   "major": false,
-   "inPrice": 0.0,
-   "outPrice": 0.0,
    "context": 1048576,
    "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data..."
   },
@@ -812,8 +824,8 @@
    "created": 1791907477,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 2.0,
-   "outPrice": 10.0,
+   "inPrice": 4.0,
+   "outPrice": 20.0,
    "context": 1048576,
    "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across..."
   },
@@ -824,8 +836,8 @@
    "created": 1791907477,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 1.0,
-   "outPrice": 5.0,
+   "inPrice": 2.0,
+   "outPrice": 10.0,
    "context": 1048576,
    "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across..."
   },
@@ -1353,7 +1365,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.0999,
-   "outPrice": 5.0,
+   "outPrice": 4.4,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Pro family."
   },
@@ -1700,8 +1712,8 @@
    "created": 1787752741,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0356,
-   "outPrice": 0.0815,
+   "inPrice": 0.15,
+   "outPrice": 0.5,
    "context": 1048576,
    "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while..."
   },
@@ -1772,8 +1784,8 @@
    "created": 1787151053,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0698,
-   "outPrice": 1.32,
+   "inPrice": 0.4,
+   "outPrice": 2.464,
    "context": 1048576,
    "description": "This model always redirects to the latest GLM model from Z.ai."
   },
@@ -1928,8 +1940,8 @@
    "created": 1786452751,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.07,
-   "outPrice": 0.2,
+   "inPrice": 0.05,
+   "outPrice": 0.16,
    "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
   },
@@ -1976,8 +1988,8 @@
    "created": 1786302394,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.3,
-   "outPrice": 1.2,
+   "inPrice": 0.25,
+   "outPrice": 1.1,
    "context": 131072,
    "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon..."
   },
@@ -2324,8 +2336,8 @@
    "created": 1783590854,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 4.0,
-   "outPrice": 20.0,
+   "inPrice": 5.0,
+   "outPrice": 30.0,
    "context": 1050000,
    "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more..."
   },
@@ -2336,8 +2348,8 @@
    "created": 1783590854,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 2.0,
-   "outPrice": 10.0,
+   "inPrice": 2.5,
+   "outPrice": 15.0,
    "context": 1050000,
    "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more..."
   },
@@ -2348,8 +2360,8 @@
    "created": 1783590850,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 4.0,
-   "outPrice": 20.0,
+   "inPrice": 5.0,
+   "outPrice": 30.0,
    "context": 1050000,
    "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks..."
   },
@@ -2360,8 +2372,8 @@
    "created": 1783590850,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 2.0,
-   "outPrice": 10.0,
+   "inPrice": 2.5,
+   "outPrice": 15.0,
    "context": 1050000,
    "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks..."
   },
@@ -2852,8 +2864,8 @@
    "created": 1777318451,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 2.0,
-   "outPrice": 10.0,
+   "inPrice": 4.0,
+   "outPrice": 20.0,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Gemini Pro family."
   },
@@ -2924,8 +2936,8 @@
    "created": 1777260255,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.1,
-   "outPrice": 0.89,
+   "inPrice": 0.12,
+   "outPrice": 0.9,
    "context": 262144,
    "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated..."
   },
@@ -2936,8 +2948,8 @@
    "created": 1777255064,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.32,
-   "outPrice": 3.2,
+   "inPrice": 0.25,
+   "outPrice": 2.0,
    "context": 262144,
    "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs..."
   },
@@ -3008,8 +3020,8 @@
    "created": 1777000666,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.09,
-   "outPrice": 0.18,
+   "inPrice": 0.12,
+   "outPrice": 0.17,
    "context": 1048576,
    "description": "DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and..."
   },
@@ -3104,8 +3116,8 @@
    "created": 1775227989,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0765,
-   "outPrice": 0.255,
+   "inPrice": 0.09,
+   "outPrice": 0.3,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3356,8 +3368,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.085,
-   "outPrice": 0.125,
+   "inPrice": 0.083,
+   "outPrice": 0.122,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -4136,22 +4148,10 @@
    "created": 1761752836,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.075,
-   "outPrice": 0.3,
+   "inPrice": 0.17,
+   "outPrice": 0.36,
    "context": 131072,
    "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust..."
-  },
-  {
-   "id": "openai/gpt-5-image-mini",
-   "name": "OpenAI: GPT-5 Image Mini",
-   "lab": "OpenAI",
-   "created": 1760624583,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 2.5,
-   "outPrice": 2.0,
-   "context": 400000,
-   "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text..."
   },
   {
    "id": "anthropic/claude-haiku-4.5",
@@ -4484,8 +4484,8 @@
    "created": 1754414231,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.05,
-   "outPrice": 0.25,
+   "inPrice": 0.03,
+   "outPrice": 0.187,
    "context": 131072,
    "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized..."
   },
@@ -4508,8 +4508,8 @@
    "created": 1754414229,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.075,
-   "outPrice": 0.3,
+   "inPrice": 0.17,
+   "outPrice": 0.36,
    "context": 131072,
    "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for..."
   },
@@ -4754,30 +4754,6 @@
    "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on..."
   },
   {
-   "id": "google/gemini-2.5-flash",
-   "name": "Google: Gemini 2.5 Flash",
-   "lab": "Google",
-   "created": 1750172488,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.3,
-   "outPrice": 2.5,
-   "context": 1048576,
-   "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater..."
-  },
-  {
-   "id": "google/gemini-2.5-pro",
-   "name": "Google: Gemini 2.5 Pro",
-   "lab": "Google",
-   "created": 1750169544,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 1.25,
-   "outPrice": 10.0,
-   "context": 1048576,
-   "description": "Gemini 2.5 Pro is Google\u2019s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs \u201cthinking\u201d capabilities, enabling it to reason through responses with enhanced accuracy..."
-  },
-  {
    "id": "openai/o3-pro",
    "name": "OpenAI: o3 Pro",
    "lab": "OpenAI",
@@ -4886,18 +4862,6 @@
    "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following...."
   },
   {
-   "id": "openai/o4-mini:batch",
-   "name": "OpenAI: o4 Mini (batch)",
-   "lab": "OpenAI",
-   "created": 1744820942,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.55,
-   "outPrice": 2.2,
-   "context": 200000,
-   "description": "OpenAI o4-mini is a compact reasoning model in the o-series, optimized for fast, cost-efficient performance while retaining strong multimodal and agentic capabilities. It supports tool use and demonstrates competitive reasoning..."
-  },
-  {
    "id": "openai/gpt-4.1",
    "name": "OpenAI: GPT-4.1",
    "lab": "OpenAI",
@@ -4954,18 +4918,6 @@
    "major": false,
    "inPrice": 0.1,
    "outPrice": 0.4,
-   "context": 1047576,
-   "description": "For tasks that demand low latency, GPT\u20114.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million..."
-  },
-  {
-   "id": "openai/gpt-4.1-nano:batch",
-   "name": "OpenAI: GPT-4.1 Nano (batch)",
-   "lab": "OpenAI",
-   "created": 1744651369,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.2,
    "context": 1047576,
    "description": "For tasks that demand low latency, GPT\u20114.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million..."
   },
@@ -5172,18 +5124,6 @@
    "outPrice": 0.78,
    "context": 1000000,
    "description": "Qwen-Plus, based on the Qwen2.5 foundation model, is a 131K context model with a balanced performance, speed, and cost combination."
-  },
-  {
-   "id": "openai/o3-mini:batch",
-   "name": "OpenAI: o3 Mini (batch)",
-   "lab": "OpenAI",
-   "created": 1738351721,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.55,
-   "outPrice": 2.2,
-   "context": 200000,
-   "description": "OpenAI o3-mini is a cost-efficient language model optimized for STEM reasoning tasks, particularly excelling in science, mathematics, and coding. This model supports the `reasoning_effort` parameter, which can be set to..."
   },
   {
    "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -5402,18 +5342,6 @@
    "description": "command-r-plus-08-2024 is an update of the [Command R+](/models/cohere/command-r-plus) with roughly 50% higher throughput and 25% lower latencies as compared to the previous Command R+ version, while keeping the hardware footprint..."
   },
   {
-   "id": "sao10k/l3.1-euryale-70b",
-   "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-   "lab": "sao10k",
-   "created": 1724803200,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.85,
-   "outPrice": 0.85,
-   "context": 131072,
-   "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b)."
-  },
-  {
    "id": "sao10k/l3-lunaris-8b",
    "name": "Sao10K: Llama 3 8B Lunaris",
    "lab": "sao10k",
@@ -5568,18 +5496,6 @@
    "outPrice": 6.0,
    "context": 65536,
    "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,..."
-  },
-  {
-   "id": "openai/gpt-4-turbo:batch",
-   "name": "OpenAI: GPT-4 Turbo (batch)",
-   "lab": "OpenAI",
-   "created": 1712620800,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 5.0,
-   "outPrice": 15.0,
-   "context": 128000,
-   "description": "The latest GPT-4 Turbo model with vision capabilities. Vision requests can now use JSON mode and function calling.\n\nTraining data: up to December 2023."
   },
   {
    "id": "mistralai/mistral-large",
