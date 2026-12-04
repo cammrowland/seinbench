@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "models": [
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "lab": "Qwen",
+   "created": 1796350868,
+   "firstSeen": "2026-12-04",
+   "major": true,
+   "inPrice": 0.06,
+   "outPrice": 0.36,
+   "context": 1048576,
+   "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
+  },
   {
    "id": "minimax/minimax-m4",
    "name": "MiniMax: MiniMax M4",
@@ -130,7 +142,7 @@
    "major": false,
    "inPrice": 1.0,
    "outPrice": 2.7,
-   "context": 1000000,
+   "context": 1048576,
    "description": "Step 5 is StepFun\u2019s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it..."
   },
   {
@@ -494,6 +506,18 @@
    "description": "Muse Ember is the smallest and most efficient model from Meta that\u2019s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,..."
   },
   {
+   "id": "anthropic/claude-mythos-5.2",
+   "name": "Anthropic: Claude Mythos 5.2",
+   "lab": "Anthropic",
+   "created": 1794189415,
+   "firstSeen": "2026-12-04",
+   "major": true,
+   "inPrice": 8.0,
+   "outPrice": 40.0,
+   "context": 1000000,
+   "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
+  },
+  {
    "id": "liquid/lfm-3-1.7b",
    "name": "LiquidAI: LFM3-1.7B",
    "lab": "liquid",
@@ -584,9 +608,9 @@
    "created": 1793818990,
    "firstSeen": "2026-11-04",
    "major": false,
-   "inPrice": 0.1,
-   "outPrice": 0.3,
-   "context": 1048576,
+   "inPrice": 0.2,
+   "outPrice": 0.6,
+   "context": 131072,
    "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16."
   },
   {
@@ -624,6 +648,42 @@
    "outPrice": 1.25,
    "context": 1048576,
    "description": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds legal-domain mid-training and post-training with reinforcement..."
+  },
+  {
+   "id": "openai/gpt-5.6-cyber",
+   "name": "OpenAI: GPT-5.6 Cyber",
+   "lab": "OpenAI",
+   "created": 1793287256,
+   "firstSeen": "2026-12-04",
+   "major": true,
+   "inPrice": 12.5,
+   "outPrice": 75.0,
+   "context": 400000,
+   "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and..."
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "name": "Anthropic: Claude Mythos 5",
+   "lab": "Anthropic",
+   "created": 1793287254,
+   "firstSeen": "2026-12-04",
+   "major": true,
+   "inPrice": 10.0,
+   "outPrice": 50.0,
+   "context": 1000000,
+   "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "name": "Anthropic: Claude Mythos 5.1",
+   "lab": "Anthropic",
+   "created": 1793287252,
+   "firstSeen": "2026-12-04",
+   "major": true,
+   "inPrice": 10.0,
+   "outPrice": 50.0,
+   "context": 1000000,
+   "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity..."
   },
   {
    "id": "particle-ai/particle-1",
@@ -980,8 +1040,8 @@
    "created": 1790950024,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.075,
-   "outPrice": 0.225,
+   "inPrice": 0.3,
+   "outPrice": 0.9,
    "context": 1048576,
    "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total."
   },
@@ -1388,7 +1448,7 @@
    "created": 1789399174,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.133,
+   "inPrice": 0.1307,
    "outPrice": 4.4,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Pro family."
@@ -1532,7 +1592,7 @@
    "created": 1789021285,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0505,
+   "inPrice": 0.0503,
    "outPrice": 0.48,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
@@ -1712,8 +1772,8 @@
    "created": 1787897375,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.834,
-   "outPrice": 2.501,
+   "inPrice": 0.7506,
+   "outPrice": 2.2509,
    "context": 1048576,
    "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that..."
   },
@@ -1844,8 +1904,8 @@
    "created": 1787151053,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.7,
-   "outPrice": 2.2,
+   "inPrice": 1.2,
+   "outPrice": 4.0,
    "context": 1048576,
    "description": "This model always redirects to the latest GLM model from Z.ai."
   },
@@ -1964,7 +2024,7 @@
    "created": 1786549364,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.133,
+   "inPrice": 0.1307,
    "outPrice": 4.4,
    "context": 1048576,
    "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro."
@@ -2002,7 +2062,7 @@
    "major": false,
    "inPrice": 0.06,
    "outPrice": 0.16,
-   "context": 1048576,
+   "context": 262144,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
   },
   {
@@ -2024,8 +2084,8 @@
    "created": 1786410129,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.95,
-   "outPrice": 4.0,
+   "inPrice": 1.9,
+   "outPrice": 6.0,
    "context": 262144,
    "description": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts. It is suited for Japanese instruction following,..."
   },
@@ -2048,8 +2108,8 @@
    "created": 1786302394,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.25,
-   "outPrice": 1.1,
+   "inPrice": 0.3,
+   "outPrice": 1.2,
    "context": 131072,
    "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon..."
   },
@@ -2084,8 +2144,8 @@
    "created": 1785606009,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0449,
-   "outPrice": 0.1346,
+   "inPrice": 0.0458,
+   "outPrice": 0.27,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family."
   },
@@ -2096,7 +2156,7 @@
    "created": 1785478908,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.045,
+   "inPrice": 0.0458,
    "outPrice": 0.27,
    "context": 1048576,
    "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows...."
@@ -2265,7 +2325,7 @@
    "firstSeen": "2026-10-24",
    "major": true,
    "inPrice": 0.192,
-   "outPrice": 16.0,
+   "outPrice": 15.9,
    "context": 1048576,
    "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at..."
   },
@@ -2492,8 +2552,8 @@
    "created": 1783344048,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.132,
-   "outPrice": 0.528,
+   "inPrice": 0.0825,
+   "outPrice": 0.33,
    "context": 262144,
    "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:..."
   },
@@ -2996,8 +3056,8 @@
    "created": 1777260255,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.114,
-   "outPrice": 0.856,
+   "inPrice": 0.117,
+   "outPrice": 0.875,
    "context": 262144,
    "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated..."
   },
@@ -3068,8 +3128,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.7961,
-   "outPrice": 1.5581,
+   "inPrice": 0.6863,
+   "outPrice": 1.5569,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3176,8 +3236,8 @@
    "created": 1775227989,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.09,
-   "outPrice": 0.3,
+   "inPrice": 0.0675,
+   "outPrice": 0.225,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3428,8 +3488,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.081,
-   "outPrice": 0.119,
+   "inPrice": 0.085,
+   "outPrice": 0.125,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -3992,8 +4052,8 @@
    "created": 1764696672,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.3,
-   "outPrice": 2.5,
+   "inPrice": 0.33,
+   "outPrice": 2.75,
    "context": 1000000,
    "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text. Nova 2 Lite demonstrates standout capabilities in processing..."
   },
@@ -4728,6 +4788,18 @@
    "outPrice": 0.9,
    "context": 128000,
    "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an \u201cuncensored\u201d instruct-tuned LLM, preserving..."
+  },
+  {
+   "id": "tngtech/deepseek-r1t2-chimera",
+   "name": "TNG: DeepSeek R1T2 Chimera",
+   "lab": "tngtech",
+   "created": 1751986985,
+   "firstSeen": "2026-12-04",
+   "major": false,
+   "inPrice": 1.0,
+   "outPrice": 2.625,
+   "context": 131072,
+   "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI\u2019s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The..."
   },
   {
    "id": "morph/morph-v3-large",
