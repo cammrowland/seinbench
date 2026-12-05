@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "models": [
+  {
+   "id": "stealth/tinsel-alpha",
+   "name": "Tinsel Alpha",
+   "lab": "stealth",
+   "created": 1796352012,
+   "firstSeen": "2026-12-05",
+   "major": false,
+   "inPrice": 0.0,
+   "outPrice": 0.0,
+   "context": 1048576,
+   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,..."
+  },
   {
    "id": "qwen/qwen4-35b-a3b",
    "name": "Qwen: Qwen4 35B A3B",
@@ -620,8 +632,8 @@
    "created": 1793766031,
    "firstSeen": "2026-11-04",
    "major": false,
-   "inPrice": 0.417,
-   "outPrice": 1.2505,
+   "inPrice": 0.834,
+   "outPrice": 2.501,
    "context": 1048576,
    "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity..."
   },
@@ -3056,8 +3068,8 @@
    "created": 1777260255,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.117,
-   "outPrice": 0.875,
+   "inPrice": 0.116,
+   "outPrice": 0.867,
    "context": 262144,
    "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated..."
   },
@@ -3128,8 +3140,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.6863,
-   "outPrice": 1.5569,
+   "inPrice": 0.89,
+   "outPrice": 1.5069,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3188,8 +3200,8 @@
    "created": 1776699402,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.65,
-   "outPrice": 3.41,
+   "inPrice": 0.95,
+   "outPrice": 4.0,
    "context": 262144,
    "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and..."
   },
@@ -3488,8 +3500,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.085,
-   "outPrice": 0.125,
+   "inPrice": 0.084,
+   "outPrice": 0.124,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -3986,18 +3998,6 @@
    "description": "GPT-5.2 is the latest frontier-grade model in the GPT-5 series, offering stronger agentic and long context perfomance compared to GPT-5.1. It uses adaptive reasoning to allocate computation dynamically, responding quickly..."
   },
   {
-   "id": "mistralai/devstral-2512",
-   "name": "Mistral: Devstral 2 2512",
-   "lab": "Mistral",
-   "created": 1765285419,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.4,
-   "outPrice": 2.0,
-   "context": 262144,
-   "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring..."
-  },
-  {
    "id": "relace/relace-search",
    "name": "Relace: Relace Search",
    "lab": "relace",
@@ -4136,8 +4136,8 @@
    "created": 1764594642,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.26,
-   "outPrice": 0.38,
+   "inPrice": 0.28,
+   "outPrice": 0.42,
    "context": 163840,
    "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism..."
   },
@@ -4592,8 +4592,8 @@
    "created": 1754414231,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.03,
-   "outPrice": 0.187,
+   "inPrice": 0.09,
+   "outPrice": 0.36,
    "context": 131072,
    "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized..."
   },
@@ -4616,8 +4616,8 @@
    "created": 1754414229,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.17,
-   "outPrice": 0.36,
+   "inPrice": 0.03,
+   "outPrice": 0.13,
    "context": 131072,
    "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for..."
   },
@@ -5186,18 +5186,6 @@
    "description": "Sonar Deep Research is a research-focused model designed for multi-step retrieval, synthesis, and reasoning across complex topics. It autonomously searches, reads, and evaluates sources, refining its approach as it gathers..."
   },
   {
-   "id": "mistralai/mistral-saba",
-   "name": "Mistral: Saba",
-   "lab": "Mistral",
-   "created": 1739803239,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 0.2,
-   "outPrice": 0.6,
-   "context": 32768,
-   "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional..."
-  },
-  {
    "id": "aion-labs/aion-rp-llama-3.1-8b",
    "name": "AionLabs: Aion-RP 1.0 (8B)",
    "lab": "aion-labs",
@@ -5354,18 +5342,6 @@
    "description": "The 2024-11-20 version of GPT-4o offers a leveled-up creative writing ability with more natural, engaging, and tailored writing to improve relevance & readability. It\u2019s also better at working with uploaded..."
   },
   {
-   "id": "mistralai/mistral-large-2407",
-   "name": "Mistral Large 2407",
-   "lab": "Mistral",
-   "created": 1731978415,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 2.0,
-   "outPrice": 6.0,
-   "context": 131072,
-   "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)...."
-  },
-  {
    "id": "qwen/qwen-2.5-coder-32b-instruct",
    "name": "Qwen2.5 Coder 32B Instruct",
    "lab": "Qwen",
@@ -5388,18 +5364,6 @@
    "outPrice": 0.4,
    "context": 1024000,
    "description": "UnslopNemo v4.1 is the latest addition from the creator of Rocinante, designed for adventure writing and role-play scenarios."
-  },
-  {
-   "id": "anthracite-org/magnum-v4-72b",
-   "name": "Magnum v4 72B",
-   "lab": "anthracite-org",
-   "created": 1729555200,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 2.5,
-   "outPrice": 5.0,
-   "context": 32768,
-   "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\nThe model is fine-tuned on top of [Qwen2.5 72B](https://open"
   },
   {
    "id": "meta-llama/llama-3.2-3b-instruct",
@@ -5594,100 +5558,16 @@
    "description": "GPT-4o (\"o\" for \"omni\") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of [GPT-4 Turbo](/models/openai/gpt-4-turbo) while being twice as..."
   },
   {
-   "id": "mistralai/mixtral-8x22b-instruct",
-   "name": "Mistral: Mixtral 8x22B Instruct",
-   "lab": "Mistral",
-   "created": 1713312000,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 2.0,
-   "outPrice": 6.0,
-   "context": 65536,
-   "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,..."
-  },
-  {
-   "id": "mistralai/mistral-large",
-   "name": "Mistral Large",
-   "lab": "Mistral",
-   "created": 1708905600,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 2.0,
-   "outPrice": 6.0,
-   "context": 128000,
-   "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)...."
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-0613",
-   "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-   "lab": "OpenAI",
-   "created": 1706140800,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 1.0,
-   "outPrice": 2.0,
-   "context": 4095,
-   "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021."
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-16k",
-   "name": "OpenAI: GPT-3.5 Turbo 16k",
-   "lab": "OpenAI",
-   "created": 1693180800,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 3.0,
-   "outPrice": 4.0,
-   "context": 16385,
-   "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up..."
-  },
-  {
-   "id": "mancer/weaver",
-   "name": "Mancer: Weaver (alpha)",
-   "lab": "mancer",
-   "created": 1690934400,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.3,
-   "outPrice": 0.5,
-   "context": 8000,
-   "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations."
-  },
-  {
-   "id": "undi95/remm-slerp-l2-13b",
-   "name": "ReMM SLERP 13B",
-   "lab": "undi95",
-   "created": 1689984000,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.3,
-   "outPrice": 0.5,
-   "context": 6144,
-   "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge"
-  },
-  {
    "id": "gryphe/mythomax-l2-13b",
    "name": "MythoMax 13B",
    "lab": "gryphe",
    "created": 1688256000,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.3,
-   "outPrice": 0.5,
-   "context": 8192,
+   "inPrice": 0.08,
+   "outPrice": 0.11,
+   "context": 4096,
    "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge"
-  },
-  {
-   "id": "openai/gpt-4",
-   "name": "OpenAI: GPT-4",
-   "lab": "OpenAI",
-   "created": 1685232000,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 30.0,
-   "outPrice": 60.0,
-   "context": 8191,
-   "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning..."
   }
  ]
 }
