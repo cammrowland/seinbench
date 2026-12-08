@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "models": [
   {
    "id": "stealth/tinsel-alpha",
@@ -22,6 +22,18 @@
    "major": true,
    "inPrice": 0.06,
    "outPrice": 0.36,
+   "context": 1048576,
+   "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen: Qwen4 35B A3B (TEE)",
+   "lab": "Qwen",
+   "created": 1796350868,
+   "firstSeen": "2026-12-08",
+   "major": false,
+   "inPrice": 0.039,
+   "outPrice": 0.29,
    "context": 1048576,
    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
   },
@@ -164,8 +176,8 @@
    "created": 1795705284,
    "firstSeen": "2026-11-26",
    "major": false,
-   "inPrice": 0.06,
-   "outPrice": 0.18,
+   "inPrice": 0.12,
+   "outPrice": 0.36,
    "context": 131072,
    "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab..."
   },
@@ -212,8 +224,8 @@
    "created": 1795456634,
    "firstSeen": "2026-11-24",
    "major": false,
-   "inPrice": 0.25,
-   "outPrice": 0.5,
+   "inPrice": 0.5,
+   "outPrice": 1.0,
    "context": 1048576,
    "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher..."
   },
@@ -224,9 +236,21 @@
    "created": 1795227585,
    "firstSeen": "2026-11-21",
    "major": false,
-   "inPrice": 0.06,
-   "outPrice": 0.24,
+   "inPrice": 0.0248,
+   "outPrice": 0.099,
    "context": 1048576,
+   "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared..."
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini:tee",
+   "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+   "lab": "thinkingmachines",
+   "created": 1795227585,
+   "firstSeen": "2026-12-08",
+   "major": false,
+   "inPrice": 0.025,
+   "outPrice": 0.1,
+   "context": 262144,
    "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared..."
   },
   {
@@ -398,6 +422,18 @@
    "description": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default...."
   },
   {
+   "id": "inclusionai/ling-3.2-flash",
+   "name": "inclusionAI: Ling 3.2 Flash",
+   "lab": "inclusionai",
+   "created": 1794591958,
+   "firstSeen": "2026-12-08",
+   "major": false,
+   "inPrice": 0.3,
+   "outPrice": 0.9,
+   "context": 262144,
+   "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can..."
+  },
+  {
    "id": "google/gemini-4-hydrogen",
    "name": "Google: Gemini 4 Hydrogen",
    "lab": "Google",
@@ -422,14 +458,14 @@
    "description": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower cost and latency than..."
   },
   {
-   "id": "baidu/ernie-5.5-flash-preview:free",
-   "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+   "id": "baidu/ernie-5.5-flash-preview",
+   "name": "Baidu: ERNIE-5.5-Flash-Preview",
    "lab": "baidu",
    "created": 1794333533,
-   "firstSeen": "2026-11-11",
+   "firstSeen": "2026-12-08",
    "major": false,
-   "inPrice": 0.0,
-   "outPrice": 0.0,
+   "inPrice": 0.28,
+   "outPrice": 1.13,
    "context": 1024000,
    "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total..."
   },
@@ -800,8 +836,8 @@
    "created": 1792379569,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.075,
-   "outPrice": 0.3,
+   "inPrice": 0.15,
+   "outPrice": 0.6,
    "context": 1048576,
    "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,..."
   },
@@ -1460,7 +1496,7 @@
    "created": 1789399174,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.1307,
+   "inPrice": 0.3,
    "outPrice": 4.4,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Pro family."
@@ -1784,8 +1820,8 @@
    "created": 1787897375,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.7506,
-   "outPrice": 2.2509,
+   "inPrice": 0.834,
+   "outPrice": 2.501,
    "context": 1048576,
    "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that..."
   },
@@ -1796,8 +1832,8 @@
    "created": 1787817633,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0356,
-   "outPrice": 0.0815,
+   "inPrice": 0.0399,
+   "outPrice": 0.0784,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the GLM Flash family."
   },
@@ -1832,8 +1868,8 @@
    "created": 1787752741,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0356,
-   "outPrice": 0.0815,
+   "inPrice": 0.0399,
+   "outPrice": 0.0784,
    "context": 1048576,
    "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while..."
   },
@@ -2036,7 +2072,7 @@
    "created": 1786549364,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.1307,
+   "inPrice": 0.3,
    "outPrice": 4.4,
    "context": 1048576,
    "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro."
@@ -2074,7 +2110,7 @@
    "major": false,
    "inPrice": 0.06,
    "outPrice": 0.16,
-   "context": 262144,
+   "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
   },
   {
@@ -2492,8 +2528,8 @@
    "created": 1783590850,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 5.0,
-   "outPrice": 30.0,
+   "inPrice": 5.5,
+   "outPrice": 33.0,
    "context": 1050000,
    "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks..."
   },
@@ -2564,8 +2600,8 @@
    "created": 1783344048,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0825,
-   "outPrice": 0.33,
+   "inPrice": 0.132,
+   "outPrice": 0.528,
    "context": 262144,
    "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:..."
   },
@@ -2654,6 +2690,18 @@
    "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,..."
   },
   {
+   "id": "z-ai/glm-5.2:tee",
+   "name": "Z.ai: GLM 5.2 (TEE)",
+   "lab": "Z.ai",
+   "created": 1781631930,
+   "firstSeen": "2026-12-08",
+   "major": false,
+   "inPrice": 0.55,
+   "outPrice": 1.75,
+   "context": 1048576,
+   "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,..."
+  },
+  {
    "id": "openrouter/fusion",
    "name": "OpenRouter: Fusion",
    "lab": "openrouter",
@@ -2720,8 +2768,8 @@
    "created": 1780551208,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.5,
-   "outPrice": 2.15,
+   "inPrice": 0.25,
+   "outPrice": 2.0,
    "context": 262144,
    "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it..."
   },
@@ -3068,8 +3116,8 @@
    "created": 1777260255,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.119,
-   "outPrice": 0.894,
+   "inPrice": 0.12,
+   "outPrice": 0.9,
    "context": 262144,
    "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated..."
   },
@@ -3081,7 +3129,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.25,
-   "outPrice": 2.0,
+   "outPrice": 2.43,
    "context": 262144,
    "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs..."
   },
@@ -3242,14 +3290,26 @@
    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
   },
   {
+   "id": "z-ai/glm-5.1:tee",
+   "name": "Z.ai: GLM 5.1 (TEE)",
+   "lab": "Z.ai",
+   "created": 1775578025,
+   "firstSeen": "2026-12-08",
+   "major": false,
+   "inPrice": 0.85,
+   "outPrice": 2.75,
+   "context": 202752,
+   "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
+  },
+  {
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Google: Gemma 4 26B A4B ",
    "lab": "Google",
    "created": 1775227989,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0675,
-   "outPrice": 0.225,
+   "inPrice": 0.0445,
+   "outPrice": 0.1633,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3262,6 +3322,18 @@
    "major": false,
    "inPrice": 0.0,
    "outPrice": 0.0,
+   "context": 262144,
+   "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "lab": "Google",
+   "created": 1775227989,
+   "firstSeen": "2026-12-08",
+   "major": false,
+   "inPrice": 0.045,
+   "outPrice": 0.165,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -4226,18 +4298,6 @@
    "description": "GPT-5.1-Codex-Mini is a smaller and faster version of GPT-5.1-Codex"
   },
   {
-   "id": "amazon/nova-premier-v1",
-   "name": "Amazon: Nova Premier 1.0",
-   "lab": "amazon",
-   "created": 1761950332,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 2.5,
-   "outPrice": 12.5,
-   "context": 1000000,
-   "description": "Amazon Nova Premier is the most capable of Amazon\u2019s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models."
-  },
-  {
    "id": "perplexity/sonar-pro-search",
    "name": "Perplexity: Sonar Pro Search",
    "lab": "perplexity",
@@ -4858,7 +4918,7 @@
    "major": false,
    "inPrice": 0.075,
    "outPrice": 0.2,
-   "context": 256000,
+   "context": 131072,
    "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on..."
   },
   {
@@ -5084,8 +5144,8 @@
    "created": 1741905510,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.1,
+   "inPrice": 0.04,
+   "outPrice": 0.05,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
@@ -5133,7 +5193,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.08,
-   "outPrice": 0.45,
+   "outPrice": 0.16,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
@@ -5264,8 +5324,8 @@
    "created": 1735241320,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.2574,
-   "outPrice": 1.0287,
+   "inPrice": 0.32,
+   "outPrice": 0.89,
    "context": 163840,
    "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations..."
   },
