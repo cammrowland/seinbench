@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "models": [
   {
    "id": "google/gemini-nano-banana-3",
@@ -32,8 +32,8 @@
    "created": 1796350868,
    "firstSeen": "2026-12-04",
    "major": true,
-   "inPrice": 0.06,
-   "outPrice": 0.36,
+   "inPrice": 0.024,
+   "outPrice": 0.144,
    "context": 1048576,
    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
   },
@@ -454,7 +454,7 @@
    "major": false,
    "inPrice": 0.3,
    "outPrice": 0.9,
-   "context": 262144,
+   "context": 1048576,
    "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can..."
   },
   {
@@ -770,18 +770,6 @@
    "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data..."
   },
   {
-   "id": "particle-ai/particle-1:free",
-   "name": "Particle AI: Particle-1 (free)",
-   "lab": "particle-ai",
-   "created": 1793207893,
-   "firstSeen": "2026-12-03",
-   "major": false,
-   "inPrice": 0.0,
-   "outPrice": 0.0,
-   "context": 1048576,
-   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data..."
-  },
-  {
    "id": "openai/gpt-6.1-terra-pro",
    "name": "OpenAI: GPT-6.1 Terra Pro",
    "lab": "OpenAI",
@@ -860,8 +848,8 @@
    "created": 1792379569,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.075,
-   "outPrice": 0.3,
+   "inPrice": 0.15,
+   "outPrice": 0.6,
    "context": 1048576,
    "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,..."
   },
@@ -872,8 +860,8 @@
    "created": 1792225624,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.02,
-   "outPrice": 0.2,
+   "inPrice": 0.045,
+   "outPrice": 0.25,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
   },
@@ -1532,7 +1520,7 @@
    "created": 1789399174,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.2443,
+   "inPrice": 0.1294,
    "outPrice": 4.4,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Pro family."
@@ -1850,25 +1838,13 @@
    "description": "Granite 4.2 8B is a dense reasoning model from IBM. It is suited for mathematics, code generation, multilingual dialogue, and agentic workflows that need multi-step reasoning. It supports full, low-effort,..."
   },
   {
-   "id": "tencent/hy4-preview",
-   "name": "Tencent: Hy4 preview",
-   "lab": "tencent",
-   "created": 1787897375,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.834,
-   "outPrice": 2.501,
-   "context": 1048576,
-   "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that..."
-  },
-  {
    "id": "~z-ai/glm-flash-latest",
    "name": "Z.ai: GLM Flash Latest",
    "lab": "~z-ai",
    "created": 1787817633,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0399,
+   "inPrice": 0.0356,
    "outPrice": 0.0784,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the GLM Flash family."
@@ -2061,7 +2037,7 @@
    "firstSeen": "2026-12-09",
    "major": false,
    "inPrice": 0.034,
-   "outPrice": 1.25,
+   "outPrice": 1.44,
    "context": 262144,
    "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be..."
   },
@@ -2120,7 +2096,7 @@
    "created": 1786549364,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.2443,
+   "inPrice": 0.1294,
    "outPrice": 4.4,
    "context": 1048576,
    "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro."
@@ -2156,8 +2132,8 @@
    "created": 1786452751,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.06,
-   "outPrice": 0.16,
+   "inPrice": 0.025,
+   "outPrice": 0.1,
    "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
   },
@@ -2252,8 +2228,8 @@
    "created": 1785478908,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0458,
-   "outPrice": 0.27,
+   "inPrice": 0.06,
+   "outPrice": 0.18,
    "context": 1048576,
    "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows...."
   },
@@ -2396,8 +2372,8 @@
    "created": 1784325956,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 1.0,
-   "outPrice": 4.05,
+   "inPrice": 1.25,
+   "outPrice": 5.0625,
    "context": 1048576,
    "description": "Inkling is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 41B active parameters out of 975B total. It is designed for general-purpose reasoning, coding, agentic and tool-use systems,..."
   },
@@ -2816,8 +2792,8 @@
    "created": 1780551208,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.5,
-   "outPrice": 2.2,
+   "inPrice": 0.3,
+   "outPrice": 1.2,
    "context": 262144,
    "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it..."
   },
@@ -3164,8 +3140,8 @@
    "created": 1777260255,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.1,
-   "outPrice": 0.9,
+   "inPrice": 0.117,
+   "outPrice": 0.875,
    "context": 262144,
    "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated..."
   },
@@ -3248,8 +3224,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.89,
-   "outPrice": 1.5169,
+   "inPrice": 0.4936,
+   "outPrice": 1.5004,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3344,8 +3320,8 @@
    "created": 1775578025,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 1.4,
-   "outPrice": 4.4,
+   "inPrice": 0.9394,
+   "outPrice": 2.9524,
    "context": 204800,
    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
   },
@@ -3356,8 +3332,8 @@
    "created": 1775578025,
    "firstSeen": "2026-12-08",
    "major": false,
-   "inPrice": 0.85,
-   "outPrice": 2.75,
+   "inPrice": 0.94,
+   "outPrice": 2.95,
    "context": 202752,
    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
   },
@@ -3644,8 +3620,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.085,
-   "outPrice": 0.125,
+   "inPrice": 0.083,
+   "outPrice": 0.122,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -3765,7 +3741,7 @@
    "firstSeen": "2026-12-09",
    "major": false,
    "inPrice": 0.18,
-   "outPrice": 1.5,
+   "outPrice": 1.725,
    "context": 262144,
    "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of..."
   },
@@ -4916,8 +4892,8 @@
    "created": 1753119555,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.14,
-   "outPrice": 0.8,
+   "inPrice": 0.09,
+   "outPrice": 0.55,
    "context": 262144,
    "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,..."
   },
@@ -5228,8 +5204,8 @@
    "created": 1741905510,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.04,
-   "outPrice": 0.05,
+   "inPrice": 0.05,
+   "outPrice": 0.1,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
