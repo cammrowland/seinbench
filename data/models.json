@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "models": [
+  {
+   "id": "openai/gpt-6.3-astra",
+   "name": "OpenAI: GPT-6.3 Astra",
+   "lab": "OpenAI",
+   "created": 1796996550,
+   "firstSeen": "2026-12-12",
+   "major": true,
+   "inPrice": 8.0,
+   "outPrice": 40.0,
+   "context": 1050000,
+   "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,..."
+  },
+  {
+   "id": "openai/gpt-6.3-astra:batch",
+   "name": "OpenAI: GPT-6.3 Astra (batch)",
+   "lab": "OpenAI",
+   "created": 1796996550,
+   "firstSeen": "2026-12-12",
+   "major": false,
+   "inPrice": 4.0,
+   "outPrice": 20.0,
+   "context": 1050000,
+   "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,..."
+  },
   {
    "id": "google/gemini-nano-banana-3",
    "name": "Google: Nano Banana 3",
@@ -454,7 +478,7 @@
    "major": false,
    "inPrice": 0.3,
    "outPrice": 0.9,
-   "context": 1048576,
+   "context": 262144,
    "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can..."
   },
   {
@@ -536,8 +560,8 @@
    "created": 1794261847,
    "firstSeen": "2026-11-13",
    "major": false,
-   "inPrice": 0.15,
-   "outPrice": 0.5,
+   "inPrice": 0.3,
+   "outPrice": 1.0,
    "context": 1048576,
    "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second..."
   },
@@ -860,8 +884,8 @@
    "created": 1792225624,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.045,
-   "outPrice": 0.25,
+   "inPrice": 0.15,
+   "outPrice": 0.6,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
   },
@@ -1520,8 +1544,8 @@
    "created": 1789399174,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.1386,
-   "outPrice": 0.4158,
+   "inPrice": 0.5491,
+   "outPrice": 1.6474,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Pro family."
   },
@@ -1664,7 +1688,7 @@
    "created": 1789021285,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.12,
+   "inPrice": 0.05,
    "outPrice": 0.48,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
@@ -1868,8 +1892,8 @@
    "created": 1787773060,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.113,
-   "outPrice": 0.382,
+   "inPrice": 0.15,
+   "outPrice": 0.47,
    "context": 1000000,
    "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis."
   },
@@ -1880,8 +1904,8 @@
    "created": 1787752741,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.105,
-   "outPrice": 0.34,
+   "inPrice": 0.074,
+   "outPrice": 0.24,
    "context": 1048576,
    "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while..."
   },
@@ -2036,7 +2060,7 @@
    "created": 1786722910,
    "firstSeen": "2026-12-09",
    "major": false,
-   "inPrice": 0.034,
+   "inPrice": 0.06,
    "outPrice": 1.25,
    "context": 262144,
    "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be..."
@@ -2132,8 +2156,8 @@
    "created": 1786452751,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.025,
-   "outPrice": 0.1,
+   "inPrice": 0.05,
+   "outPrice": 0.16,
    "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
   },
@@ -2372,8 +2396,8 @@
    "created": 1784325956,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 1.25,
-   "outPrice": 5.0625,
+   "inPrice": 1.2,
+   "outPrice": 5.0,
    "context": 1048576,
    "description": "Inkling is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 41B active parameters out of 975B total. It is designed for general-purpose reasoning, coding, agentic and tool-use systems,..."
   },
@@ -2616,18 +2640,6 @@
    "outPrice": 6.0,
    "context": 131072,
    "description": "Aion-3.0 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It uses a collaborative generation process in which multiple specialized models each contribute..."
-  },
-  {
-   "id": "tencent/hy3",
-   "name": "Tencent: Hy3",
-   "lab": "tencent",
-   "created": 1783344048,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.132,
-   "outPrice": 0.528,
-   "context": 262144,
-   "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:..."
   },
   {
    "id": "anthropic/claude-sonnet-5",
@@ -3224,8 +3236,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.3804,
-   "outPrice": 1.5721,
+   "inPrice": 0.2587,
+   "outPrice": 1.5791,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3284,8 +3296,8 @@
    "created": 1776699402,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.95,
-   "outPrice": 4.0,
+   "inPrice": 0.65,
+   "outPrice": 3.41,
    "context": 262144,
    "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and..."
   },
@@ -3344,8 +3356,8 @@
    "created": 1775227989,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0329,
-   "outPrice": 0.1206,
+   "inPrice": 0.0675,
+   "outPrice": 0.2025,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3368,8 +3380,8 @@
    "created": 1775227989,
    "firstSeen": "2026-12-08",
    "major": false,
-   "inPrice": 0.0433,
-   "outPrice": 0.159,
+   "inPrice": 0.032,
+   "outPrice": 0.117,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3620,8 +3632,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.082,
-   "outPrice": 0.121,
+   "inPrice": 0.085,
+   "outPrice": 0.125,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -4430,18 +4442,6 @@
    "description": "Qwen3-VL-8B-Instruct is a multimodal vision-language model from the Qwen3-VL series, built for high-fidelity understanding and reasoning across text, images, and video. It features improved multimodal fusion with Interleaved-MRoPE for long-horizon..."
   },
   {
-   "id": "openai/gpt-5-image",
-   "name": "OpenAI: GPT-5 Image",
-   "lab": "OpenAI",
-   "created": 1760447986,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 10.0,
-   "outPrice": 10.0,
-   "context": 400000,
-   "description": "[GPT-5](https://openrouter.ai/openai/gpt-5) Image combines OpenAI's GPT-5 model with state-of-the-art image generation capabilities. It offers major improvements in reasoning, code quality, and user experience while incorporating GPT Image 1's superior instruction following,..."
-  },
-  {
    "id": "google/gemini-2.5-flash-image",
    "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
    "lab": "Google",
@@ -4464,30 +4464,6 @@
    "outPrice": 0.6,
    "context": 262144,
    "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception..."
-  },
-  {
-   "id": "openai/gpt-5-pro",
-   "name": "OpenAI: GPT-5 Pro",
-   "lab": "OpenAI",
-   "created": 1759776663,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 15.0,
-   "outPrice": 120.0,
-   "context": 400000,
-   "description": "GPT-5 Pro is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and..."
-  },
-  {
-   "id": "openai/gpt-5-pro:batch",
-   "name": "OpenAI: GPT-5 Pro (batch)",
-   "lab": "OpenAI",
-   "created": 1759776663,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 7.5,
-   "outPrice": 60.0,
-   "context": 400000,
-   "description": "GPT-5 Pro is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and..."
   },
   {
    "id": "z-ai/glm-4.6",
@@ -4646,18 +4622,6 @@
    "description": "GPT-5 is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy..."
   },
   {
-   "id": "openai/gpt-5:batch",
-   "name": "OpenAI: GPT-5 (batch)",
-   "lab": "OpenAI",
-   "created": 1754587413,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.625,
-   "outPrice": 5.0,
-   "context": 400000,
-   "description": "GPT-5 is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy..."
-  },
-  {
    "id": "openai/gpt-5-mini",
    "name": "OpenAI: GPT-5 Mini",
    "lab": "OpenAI",
@@ -4670,18 +4634,6 @@
    "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks. It provides the same instruction-following and safety-tuning benefits as GPT-5, but with reduced latency and cost...."
   },
   {
-   "id": "openai/gpt-5-mini:batch",
-   "name": "OpenAI: GPT-5 Mini (batch)",
-   "lab": "OpenAI",
-   "created": 1754587407,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.125,
-   "outPrice": 1.0,
-   "context": 400000,
-   "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks. It provides the same instruction-following and safety-tuning benefits as GPT-5, but with reduced latency and cost...."
-  },
-  {
    "id": "openai/gpt-5-nano",
    "name": "OpenAI: GPT-5 Nano",
    "lab": "OpenAI",
@@ -4690,18 +4642,6 @@
    "major": false,
    "inPrice": 0.05,
    "outPrice": 0.4,
-   "context": 400000,
-   "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger..."
-  },
-  {
-   "id": "openai/gpt-5-nano:batch",
-   "name": "OpenAI: GPT-5 Nano (batch)",
-   "lab": "OpenAI",
-   "created": 1754587402,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.025,
-   "outPrice": 0.2,
    "context": 400000,
    "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger..."
   },
@@ -4982,18 +4922,6 @@
    "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on..."
   },
   {
-   "id": "openai/o3-pro",
-   "name": "OpenAI: o3 Pro",
-   "lab": "OpenAI",
-   "created": 1749598352,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 20.0,
-   "outPrice": 80.0,
-   "context": 200000,
-   "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently..."
-  },
-  {
    "id": "google/gemini-2.5-pro-preview",
    "name": "Google: Gemini 2.5 Pro Preview 06-05",
    "lab": "Google",
@@ -5064,30 +4992,6 @@
    "outPrice": 0.28,
    "context": 131072,
    "description": "Qwen3-32B is a dense 32.8B parameter causal language model from the Qwen3 series, optimized for both complex reasoning and efficient dialogue. It supports seamless switching between a \"thinking\" mode for..."
-  },
-  {
-   "id": "openai/o3",
-   "name": "OpenAI: o3",
-   "lab": "OpenAI",
-   "created": 1744823457,
-   "firstSeen": "2026-10-24",
-   "major": true,
-   "inPrice": 2.0,
-   "outPrice": 8.0,
-   "context": 200000,
-   "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following...."
-  },
-  {
-   "id": "openai/o3:batch",
-   "name": "OpenAI: o3 (batch)",
-   "lab": "OpenAI",
-   "created": 1744823457,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 1.0,
-   "outPrice": 4.0,
-   "context": 200000,
-   "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following...."
   },
   {
    "id": "openai/gpt-4.1",
