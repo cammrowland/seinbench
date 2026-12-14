@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "models": [
   {
    "id": "openai/gpt-6.3-astra",
@@ -200,8 +200,8 @@
    "created": 1796047803,
    "firstSeen": "2026-12-01",
    "major": false,
-   "inPrice": 0.2403,
-   "outPrice": 8.1523,
+   "inPrice": 0.23,
+   "outPrice": 8.1,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Kimi Pro family."
   },
@@ -284,8 +284,8 @@
    "created": 1795227585,
    "firstSeen": "2026-11-21",
    "major": false,
-   "inPrice": 0.06,
-   "outPrice": 0.24,
+   "inPrice": 0.075,
+   "outPrice": 0.3,
    "context": 1048576,
    "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared..."
   },
@@ -848,7 +848,7 @@
    "created": 1792778188,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.253,
+   "inPrice": 0.23,
    "outPrice": 8.1,
    "context": 1048576,
    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
@@ -932,7 +932,7 @@
    "created": 1792160499,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.3,
+   "inPrice": 0.25,
    "outPrice": 1.0,
    "context": 1048576,
    "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a..."
@@ -1544,8 +1544,8 @@
    "created": 1789399174,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.5491,
-   "outPrice": 1.6474,
+   "inPrice": 0.55,
+   "outPrice": 2.0,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Pro family."
   },
@@ -1869,7 +1869,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.0356,
-   "outPrice": 0.0784,
+   "outPrice": 0.0815,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the GLM Flash family."
   },
@@ -2036,8 +2036,8 @@
    "created": 1786722910,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.06,
-   "outPrice": 1.96,
+   "inPrice": 0.45,
+   "outPrice": 3.0,
    "context": 1024000,
    "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be..."
   },
@@ -2156,8 +2156,8 @@
    "created": 1786452751,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.16,
+   "inPrice": 0.02,
+   "outPrice": 0.09,
    "context": 1048576,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
   },
@@ -2204,8 +2204,8 @@
    "created": 1786302394,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.3,
-   "outPrice": 1.2,
+   "inPrice": 0.13,
+   "outPrice": 0.9,
    "context": 131072,
    "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon..."
   },
@@ -3152,8 +3152,8 @@
    "created": 1777260255,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.117,
-   "outPrice": 0.878,
+   "inPrice": 0.12,
+   "outPrice": 0.9,
    "context": 262144,
    "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated..."
   },
@@ -3164,8 +3164,8 @@
    "created": 1777255064,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.249,
-   "outPrice": 2.43,
+   "inPrice": 0.32,
+   "outPrice": 3.2,
    "context": 262144,
    "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs..."
   },
@@ -3236,7 +3236,7 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.89,
+   "inPrice": 0.8882,
    "outPrice": 1.5069,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
@@ -3332,8 +3332,8 @@
    "created": 1775578025,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.9394,
-   "outPrice": 2.9524,
+   "inPrice": 1.4,
+   "outPrice": 4.4,
    "context": 204800,
    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
   },
@@ -3884,8 +3884,8 @@
    "created": 1771223018,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.45,
-   "outPrice": 3.0,
+   "inPrice": 0.6,
+   "outPrice": 3.6,
    "context": 262144,
    "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers..."
   },
