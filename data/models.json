@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "models": [
+  {
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "lab": "Mistral",
+   "created": 1797522689,
+   "firstSeen": "2026-12-17",
+   "major": false,
+   "inPrice": 0.105,
+   "outPrice": 0.3,
+   "context": 1048576,
+   "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window..."
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "name": "Mistral: Mistral 5 Nano",
+   "lab": "Mistral",
+   "created": 1797522689,
+   "firstSeen": "2026-12-17",
+   "major": false,
+   "inPrice": 0.0525,
+   "outPrice": 0.15,
+   "context": 1048576,
+   "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a..."
+  },
   {
    "id": "google/lyria-4",
    "name": "Google: Lyria 4",
@@ -26,18 +50,6 @@
    "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete..."
   },
   {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen: Qwen3.8 Flash Next",
-   "lab": "Qwen",
-   "created": 1797366751,
-   "firstSeen": "2026-12-16",
-   "major": false,
-   "inPrice": 0.15,
-   "outPrice": 0.5,
-   "context": 262144,
-   "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native..."
-  },
-  {
    "id": "scaledown/toolcall-fast:free",
    "name": "ScaleDown: Toolcall Fast (free)",
    "lab": "scaledown",
@@ -56,8 +68,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.035,
-   "outPrice": 0.22,
+   "inPrice": 0.034,
+   "outPrice": 0.46,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -128,8 +140,8 @@
    "created": 1796350868,
    "firstSeen": "2026-12-04",
    "major": true,
-   "inPrice": 0.024,
-   "outPrice": 0.144,
+   "inPrice": 0.02,
+   "outPrice": 0.15,
    "context": 1048576,
    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
   },
@@ -154,7 +166,7 @@
    "major": false,
    "inPrice": 0.8,
    "outPrice": 3.1,
-   "context": 1000000,
+   "context": 1048576,
    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon..."
   },
   {
@@ -272,7 +284,7 @@
    "created": 1796047803,
    "firstSeen": "2026-12-01",
    "major": false,
-   "inPrice": 0.21,
+   "inPrice": 0.207,
    "outPrice": 8.1,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Kimi Pro family."
@@ -380,8 +392,8 @@
    "created": 1795222188,
    "firstSeen": "2026-11-21",
    "major": false,
-   "inPrice": 0.15,
-   "outPrice": 1.875,
+   "inPrice": 0.2,
+   "outPrice": 2.5,
    "context": 262144,
    "description": "DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b) using reinforcement learning only on long-horizon agent tasks, with no supervised fine-tuning or distillation. It is..."
   },
@@ -920,7 +932,7 @@
    "created": 1792778188,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.21,
+   "inPrice": 0.207,
    "outPrice": 8.1,
    "context": 1048576,
    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
@@ -956,8 +968,8 @@
    "created": 1792225624,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.045,
-   "outPrice": 0.25,
+   "inPrice": 0.1,
+   "outPrice": 0.4,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
   },
@@ -1004,8 +1016,8 @@
    "created": 1792160499,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.3,
-   "outPrice": 1.0,
+   "inPrice": 0.125,
+   "outPrice": 0.4,
    "context": 1048576,
    "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a..."
   },
@@ -1628,8 +1640,8 @@
    "created": 1789399150,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.035,
-   "outPrice": 0.22,
+   "inPrice": 0.034,
+   "outPrice": 0.46,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Flash family."
   },
@@ -1928,8 +1940,8 @@
    "created": 1787817633,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.074,
-   "outPrice": 0.24,
+   "inPrice": 0.042,
+   "outPrice": 0.184,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the GLM Flash family."
   },
@@ -1964,8 +1976,8 @@
    "created": 1787752741,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.074,
-   "outPrice": 0.24,
+   "inPrice": 0.042,
+   "outPrice": 0.184,
    "context": 1048576,
    "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while..."
   },
@@ -2120,8 +2132,8 @@
    "created": 1786722910,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.035,
-   "outPrice": 1.5,
+   "inPrice": 0.04,
+   "outPrice": 1.35,
    "context": 1024000,
    "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be..."
   },
@@ -2888,8 +2900,8 @@
    "created": 1780551208,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.5,
-   "outPrice": 2.2,
+   "inPrice": 0.3,
+   "outPrice": 1.2,
    "context": 262144,
    "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it..."
   },
@@ -3320,8 +3332,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.7049,
-   "outPrice": 1.544,
+   "inPrice": 0.8435,
+   "outPrice": 1.5381,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3416,8 +3428,8 @@
    "created": 1775578025,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.9394,
-   "outPrice": 2.9524,
+   "inPrice": 1.4,
+   "outPrice": 4.4,
    "context": 204800,
    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
   },
@@ -3440,8 +3452,8 @@
    "created": 1775227989,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0765,
-   "outPrice": 0.2295,
+   "inPrice": 0.09,
+   "outPrice": 0.27,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3716,8 +3728,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.074,
-   "outPrice": 0.108,
+   "inPrice": 0.085,
+   "outPrice": 0.125,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -3968,8 +3980,8 @@
    "created": 1771223018,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.6,
-   "outPrice": 3.6,
+   "inPrice": 0.45,
+   "outPrice": 3.0,
    "context": 262144,
    "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers..."
   },
@@ -4364,8 +4376,8 @@
    "created": 1764594642,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.28,
-   "outPrice": 0.42,
+   "inPrice": 0.26,
+   "outPrice": 0.38,
    "context": 163840,
    "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism..."
   },
@@ -4979,18 +4991,6 @@
    "inPrice": 0.8,
    "outPrice": 1.2,
    "context": 262144,
-   "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>..."
-  },
-  {
-   "id": "morph/morph-v3-fast:batch",
-   "name": "Morph: Morph V3 Fast (batch)",
-   "lab": "morph",
-   "created": 1751910002,
-   "firstSeen": "2026-11-08",
-   "major": false,
-   "inPrice": 0.4,
-   "outPrice": 0.6,
-   "context": 81920,
    "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>..."
   },
   {
