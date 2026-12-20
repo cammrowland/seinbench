@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "models": [
   {
    "id": "prime-intellect/intellect-4",
@@ -164,8 +164,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.15,
+   "inPrice": 0.045,
+   "outPrice": 0.2,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -320,8 +320,8 @@
    "created": 1796147413,
    "firstSeen": "2026-12-02",
    "major": false,
-   "inPrice": 0.78,
-   "outPrice": 2.34,
+   "inPrice": 1.0,
+   "outPrice": 3.0,
    "context": 1048576,
    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
   },
@@ -1076,8 +1076,8 @@
    "created": 1792225624,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.1,
-   "outPrice": 0.4,
+   "inPrice": 0.098,
+   "outPrice": 0.294,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
   },
@@ -3536,8 +3536,8 @@
    "created": 1775578025,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.94,
-   "outPrice": 2.95,
+   "inPrice": 0.966,
+   "outPrice": 3.036,
    "context": 204800,
    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
   },
@@ -3548,8 +3548,8 @@
    "created": 1775578025,
    "firstSeen": "2026-12-08",
    "major": false,
-   "inPrice": 0.94,
-   "outPrice": 2.95,
+   "inPrice": 1.25,
+   "outPrice": 4.0,
    "context": 202752,
    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
   },
@@ -5264,8 +5264,8 @@
    "created": 1741905510,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.1,
+   "inPrice": 0.04,
+   "outPrice": 0.05,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
@@ -5313,7 +5313,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.08,
-   "outPrice": 0.16,
+   "outPrice": 0.45,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
