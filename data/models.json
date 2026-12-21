@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "models": [
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "name": "OpenAI: GPT-6.2 Cyber",
+   "lab": "OpenAI",
+   "created": 1797888342,
+   "firstSeen": "2026-12-21",
+   "major": true,
+   "inPrice": 40.0,
+   "outPrice": 200.0,
+   "context": 1050000,
+   "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited..."
+  },
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Anthropic: Claude Opus 5.6",
+   "lab": "Anthropic",
+   "created": 1797877359,
+   "firstSeen": "2026-12-21",
+   "major": true,
+   "inPrice": 4.0,
+   "outPrice": 20.0,
+   "context": 1000000,
+   "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,..."
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "lab": "Anthropic",
+   "created": 1797877358,
+   "firstSeen": "2026-12-21",
+   "major": true,
+   "inPrice": 2.0,
+   "outPrice": 10.0,
+   "context": 1000000,
+   "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent..."
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "lab": "subquadratic",
+   "created": 1797869677,
+   "firstSeen": "2026-12-21",
+   "major": false,
+   "inPrice": 0.05,
+   "outPrice": 0.25,
+   "context": 4194304,
+   "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to..."
+  },
   {
    "id": "prime-intellect/intellect-4",
    "name": "Prime Intellect: INTELLECT-4",
@@ -165,7 +213,7 @@
    "firstSeen": "2026-12-15",
    "major": false,
    "inPrice": 0.045,
-   "outPrice": 0.2,
+   "outPrice": 0.196,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -392,8 +440,20 @@
    "created": 1796047803,
    "firstSeen": "2026-12-01",
    "major": false,
-   "inPrice": 0.207,
-   "outPrice": 8.1,
+   "inPrice": 0.2298,
+   "outPrice": 8.991,
+   "context": 1048576,
+   "description": "This model always redirects to the latest model in the Kimi Pro family."
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+   "lab": "~moonshotai",
+   "created": 1796047803,
+   "firstSeen": "2026-12-21",
+   "major": false,
+   "inPrice": 4.0,
+   "outPrice": 20.0,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Kimi Pro family."
   },
@@ -758,6 +818,18 @@
    "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second..."
   },
   {
+   "id": "thinkingmachines/inkling-2-small:tee",
+   "name": "Thinking Machines: Inkling 2 Small (TEE)",
+   "lab": "thinkingmachines",
+   "created": 1794261847,
+   "firstSeen": "2026-12-21",
+   "major": false,
+   "inPrice": 0.3,
+   "outPrice": 1.0,
+   "context": 524288,
+   "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second..."
+  },
+  {
    "id": "anthropic/claude-fable-5.2",
    "name": "Anthropic: Claude Fable 5.2",
    "lab": "Anthropic",
@@ -1040,8 +1112,8 @@
    "created": 1792778188,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.207,
-   "outPrice": 8.1,
+   "inPrice": 0.2298,
+   "outPrice": 8.991,
    "context": 1048576,
    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
   },
@@ -1054,6 +1126,18 @@
    "major": false,
    "inPrice": 0.372,
    "outPrice": 5.583,
+   "context": 1048576,
+   "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+   "lab": "Moonshot",
+   "created": 1792778188,
+   "firstSeen": "2026-12-21",
+   "major": false,
+   "inPrice": 4.0,
+   "outPrice": 20.0,
    "context": 1048576,
    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
   },
@@ -1868,8 +1952,8 @@
    "created": 1789021285,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.48,
+   "inPrice": 0.13,
+   "outPrice": 0.59,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
   },
@@ -2162,6 +2246,18 @@
    "description": "This model always redirects to the latest GLM model from Z.ai."
   },
   {
+   "id": "~z-ai/glm-latest:tee",
+   "name": "Z.ai: GLM Latest (TEE)",
+   "lab": "~z-ai",
+   "created": 1787151053,
+   "firstSeen": "2026-12-21",
+   "major": false,
+   "inPrice": 1.8,
+   "outPrice": 5.75,
+   "context": 1048576,
+   "description": "This model always redirects to the latest GLM model from Z.ai."
+  },
+  {
    "id": "tencent/hy-mt2-7b",
    "name": "Tencent: Hy-MT2-7B",
    "lab": "tencent",
@@ -2180,8 +2276,8 @@
    "created": 1787086655,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.0697,
-   "outPrice": 1.4,
+   "inPrice": 0.0774,
+   "outPrice": 1.554,
    "context": 1048576,
    "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves..."
   },
@@ -2206,6 +2302,18 @@
    "major": false,
    "inPrice": 0.0,
    "outPrice": 0.0,
+   "context": 1048576,
+   "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves..."
+  },
+  {
+   "id": "z-ai/glm-5.3:tee",
+   "name": "Z.ai: GLM 5.3 (TEE)",
+   "lab": "Z.ai",
+   "created": 1787086655,
+   "firstSeen": "2026-12-21",
+   "major": false,
+   "inPrice": 1.8,
+   "outPrice": 5.75,
    "context": 1048576,
    "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves..."
   },
@@ -2240,8 +2348,8 @@
    "created": 1786722910,
    "firstSeen": "2026-12-09",
    "major": false,
-   "inPrice": 0.075,
-   "outPrice": 1.56,
+   "inPrice": 0.04,
+   "outPrice": 1.25,
    "context": 262144,
    "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be..."
   },
@@ -2336,8 +2444,8 @@
    "created": 1786452751,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.02,
-   "outPrice": 0.096,
+   "inPrice": 0.025,
+   "outPrice": 0.1,
    "context": 262144,
    "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that..."
   },
@@ -3440,8 +3548,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.8812,
-   "outPrice": 1.5082,
+   "inPrice": 0.7539,
+   "outPrice": 1.5099,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3560,8 +3668,8 @@
    "created": 1775227989,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0562,
-   "outPrice": 0.1688,
+   "inPrice": 0.0638,
+   "outPrice": 0.1913,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3824,8 +3932,8 @@
    "created": 1773152396,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.085,
-   "outPrice": 0.125,
+   "inPrice": 0.073,
+   "outPrice": 0.108,
    "context": 262144,
    "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
   },
@@ -4160,8 +4268,8 @@
    "created": 1769487076,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.5,
-   "outPrice": 2.5,
+   "inPrice": 0.6,
+   "outPrice": 3.0,
    "context": 262144,
    "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed..."
   },
@@ -5000,8 +5108,8 @@
    "created": 1753119555,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.09,
-   "outPrice": 0.55,
+   "inPrice": 0.14,
+   "outPrice": 0.8,
    "context": 262144,
    "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,..."
   },
@@ -5012,8 +5120,8 @@
    "created": 1752094966,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.2,
-   "outPrice": 0.9,
+   "inPrice": 0.1,
+   "outPrice": 0.45,
    "context": 128000,
    "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an \u201cuncensored\u201d instruct-tuned LLM, preserving..."
   },
@@ -5264,8 +5372,8 @@
    "created": 1741905510,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.04,
-   "outPrice": 0.05,
+   "inPrice": 0.05,
+   "outPrice": 0.1,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
@@ -5313,7 +5421,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.08,
-   "outPrice": 0.45,
+   "outPrice": 0.16,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
