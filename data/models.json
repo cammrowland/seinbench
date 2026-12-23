@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "models": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -200,8 +200,8 @@
    "created": 1797368414,
    "firstSeen": "2026-12-16",
    "major": false,
-   "inPrice": 3.2,
-   "outPrice": 17.6,
+   "inPrice": 4.0,
+   "outPrice": 22.0,
    "context": 32000,
    "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete..."
   },
@@ -224,8 +224,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.15,
-   "outPrice": 0.6,
+   "inPrice": 0.02,
+   "outPrice": 0.1,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -236,8 +236,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.045,
-   "outPrice": 0.141,
+   "inPrice": 0.024,
+   "outPrice": 0.088,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -286,6 +286,18 @@
    "major": false,
    "inPrice": 1.5,
    "outPrice": 7.5,
+   "context": 131072,
+   "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text...."
+  },
+  {
+   "id": "google/gemini-nano-banana-3:batch",
+   "name": "Google: Nano Banana 3 (batch)",
+   "lab": "Google",
+   "created": 1796749366,
+   "firstSeen": "2026-12-23",
+   "major": false,
+   "inPrice": 0.75,
+   "outPrice": 3.75,
    "context": 131072,
    "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text...."
   },
@@ -404,8 +416,8 @@
    "created": 1796147413,
    "firstSeen": "2026-12-19",
    "major": false,
-   "inPrice": 0.448,
-   "outPrice": 1.357,
+   "inPrice": 0.485,
+   "outPrice": 1.466,
    "context": 1048576,
    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
   },
@@ -464,8 +476,8 @@
    "created": 1796047803,
    "firstSeen": "2026-12-01",
    "major": false,
-   "inPrice": 0.2298,
-   "outPrice": 8.991,
+   "inPrice": 0.3,
+   "outPrice": 8.0,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Kimi Pro family."
   },
@@ -560,8 +572,8 @@
    "created": 1795227585,
    "firstSeen": "2026-11-21",
    "major": false,
-   "inPrice": 0.0248,
-   "outPrice": 0.099,
+   "inPrice": 0.06,
+   "outPrice": 0.24,
    "context": 1048576,
    "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared..."
   },
@@ -1148,8 +1160,8 @@
    "created": 1792778188,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.2298,
-   "outPrice": 8.991,
+   "inPrice": 0.3,
+   "outPrice": 8.0,
    "context": 1048576,
    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
   },
@@ -1868,8 +1880,8 @@
    "created": 1789399150,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.15,
-   "outPrice": 0.6,
+   "inPrice": 0.02,
+   "outPrice": 0.1,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Flash family."
   },
@@ -2156,8 +2168,8 @@
    "created": 1787817633,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.11,
-   "outPrice": 0.6,
+   "inPrice": 0.075,
+   "outPrice": 0.25,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the GLM Flash family."
   },
@@ -2192,8 +2204,8 @@
    "created": 1787752741,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.11,
-   "outPrice": 0.6,
+   "inPrice": 0.075,
+   "outPrice": 0.25,
    "context": 1048576,
    "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while..."
   },
@@ -2900,8 +2912,8 @@
    "created": 1783590850,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 5.0,
-   "outPrice": 30.0,
+   "inPrice": 5.5,
+   "outPrice": 33.0,
    "context": 1050000,
    "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks..."
   },
@@ -3572,8 +3584,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.764,
-   "outPrice": 1.5028,
+   "inPrice": 0.7454,
+   "outPrice": 1.5157,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -4052,8 +4064,8 @@
    "created": 1772053822,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.065,
-   "outPrice": 0.75,
+   "inPrice": 0.15,
+   "outPrice": 1.0,
    "context": 262144,
    "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall..."
   },
@@ -4880,7 +4892,7 @@
    "created": 1757612213,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.1,
+   "inPrice": 0.09,
    "outPrice": 1.1,
    "context": 262144,
    "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without \u201cthinking\u201d traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual..."
@@ -5372,8 +5384,8 @@
    "created": 1741905510,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.04,
-   "outPrice": 0.05,
+   "inPrice": 0.05,
+   "outPrice": 0.1,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
@@ -5421,7 +5433,7 @@
    "firstSeen": "2026-10-24",
    "major": false,
    "inPrice": 0.08,
-   "outPrice": 0.45,
+   "outPrice": 0.16,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
