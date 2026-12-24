@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "models": [
+  {
+   "id": "tencent/hy4.1-flash",
+   "name": "Tencent: Hy4.1 flash",
+   "lab": "tencent",
+   "created": 1798084902,
+   "firstSeen": "2026-12-24",
+   "major": false,
+   "inPrice": 0.035,
+   "outPrice": 0.1405,
+   "context": 1048576,
+   "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token..."
+  },
   {
    "id": "openai/gpt-6.2-cyber",
    "name": "OpenAI: GPT-6.2 Cyber",
@@ -236,8 +248,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.024,
-   "outPrice": 0.088,
+   "inPrice": 0.025,
+   "outPrice": 0.15,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -248,8 +260,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-18",
    "major": false,
-   "inPrice": 0.55,
-   "outPrice": 1.4,
+   "inPrice": 0.21,
+   "outPrice": 1.1,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -572,8 +584,8 @@
    "created": 1795227585,
    "firstSeen": "2026-11-21",
    "major": false,
-   "inPrice": 0.06,
-   "outPrice": 0.24,
+   "inPrice": 0.0248,
+   "outPrice": 0.099,
    "context": 1048576,
    "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared..."
   },
@@ -740,8 +752,8 @@
    "created": 1794838706,
    "firstSeen": "2026-11-16",
    "major": false,
-   "inPrice": 0.07,
-   "outPrice": 0.281,
+   "inPrice": 0.035,
+   "outPrice": 0.1405,
    "context": 1048576,
    "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent..."
   },
@@ -1232,8 +1244,8 @@
    "created": 1792225624,
    "firstSeen": "2026-12-03",
    "major": false,
-   "inPrice": 0.3,
-   "outPrice": 1.2,
+   "inPrice": 0.21,
+   "outPrice": 1.1,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
   },
@@ -1892,8 +1904,8 @@
    "created": 1789399150,
    "firstSeen": "2026-12-03",
    "major": false,
-   "inPrice": 0.55,
-   "outPrice": 1.4,
+   "inPrice": 0.21,
+   "outPrice": 1.1,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Flash family."
   },
@@ -2606,18 +2618,6 @@
    "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows...."
   },
   {
-   "id": "thinkingmachines/inkling-small",
-   "name": "Thinking Machines: Inkling Small",
-   "lab": "thinkingmachines",
-   "created": 1785443117,
-   "firstSeen": "2026-10-24",
-   "major": false,
-   "inPrice": 0.45,
-   "outPrice": 1.2,
-   "context": 524288,
-   "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of..."
-  },
-  {
    "id": "thinkingmachines/inkling-small:batch",
    "name": "Thinking Machines: Inkling Small (batch)",
    "lab": "thinkingmachines",
@@ -2768,8 +2768,8 @@
    "created": 1784215858,
    "firstSeen": "2026-12-19",
    "major": false,
-   "inPrice": 1.85,
-   "outPrice": 9.5,
+   "inPrice": 2.3,
+   "outPrice": 12.0,
    "context": 1048576,
    "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at..."
   },
@@ -3440,8 +3440,8 @@
    "created": 1777318428,
    "firstSeen": "2026-12-19",
    "major": false,
-   "inPrice": 1.85,
-   "outPrice": 9.5,
+   "inPrice": 2.3,
+   "outPrice": 12.0,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Kimi family."
   },
@@ -3584,8 +3584,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.7454,
-   "outPrice": 1.5157,
+   "inPrice": 0.8789,
+   "outPrice": 1.5146,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3680,8 +3680,8 @@
    "created": 1775578025,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 1.25,
-   "outPrice": 4.0,
+   "inPrice": 0.966,
+   "outPrice": 3.036,
    "context": 204800,
    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
   },
@@ -4064,7 +4064,7 @@
    "created": 1772053822,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.15,
+   "inPrice": 0.14,
    "outPrice": 1.0,
    "context": 262144,
    "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall..."
@@ -5756,8 +5756,8 @@
    "created": 1721692800,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.08,
+   "inPrice": 0.02,
+   "outPrice": 0.04,
    "context": 131072,
    "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to..."
   },
