@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -22,6 +22,18 @@
    "major": false,
    "inPrice": 0.035,
    "outPrice": 0.1405,
+   "context": 1048576,
+   "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token..."
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Tencent: Hy4.1 flash (TEE)",
+   "lab": "tencent",
+   "created": 1798084902,
+   "firstSeen": "2026-12-26",
+   "major": false,
+   "inPrice": 0.15,
+   "outPrice": 0.6,
    "context": 1048576,
    "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token..."
   },
@@ -260,8 +272,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.027,
-   "outPrice": 0.159,
+   "inPrice": 0.026,
+   "outPrice": 0.151,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -440,8 +452,8 @@
    "created": 1796147413,
    "firstSeen": "2026-12-19",
    "major": false,
-   "inPrice": 0.485,
-   "outPrice": 1.466,
+   "inPrice": 0.5,
+   "outPrice": 1.286,
    "context": 1048576,
    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
   },
@@ -512,8 +524,8 @@
    "created": 1796047803,
    "firstSeen": "2026-12-21",
    "major": false,
-   "inPrice": 4.0,
-   "outPrice": 20.0,
+   "inPrice": 2.0,
+   "outPrice": 10.0,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the Kimi Pro family."
   },
@@ -1208,8 +1220,8 @@
    "created": 1792778188,
    "firstSeen": "2026-12-21",
    "major": false,
-   "inPrice": 4.0,
-   "outPrice": 20.0,
+   "inPrice": 2.0,
+   "outPrice": 10.0,
    "context": 1048576,
    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
   },
@@ -1232,8 +1244,8 @@
    "created": 1792225624,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.04,
-   "outPrice": 0.3,
+   "inPrice": 0.045,
+   "outPrice": 0.25,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
   },
@@ -3753,7 +3765,7 @@
    "firstSeen": "2026-10-24",
    "major": true,
    "inPrice": 0.069,
-   "outPrice": 0.115,
+   "outPrice": 0.116,
    "context": 262144,
    "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
   },
@@ -4232,8 +4244,8 @@
    "created": 1771223018,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.45,
-   "outPrice": 3.0,
+   "inPrice": 0.5,
+   "outPrice": 3.6,
    "context": 262144,
    "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers..."
   },
@@ -4293,6 +4305,18 @@
    "firstSeen": "2026-10-24",
    "major": true,
    "inPrice": 0.12,
+   "outPrice": 0.8,
+   "context": 262144,
+   "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per..."
+  },
+  {
+   "id": "qwen/qwen3-coder-next:tee",
+   "name": "Qwen: Qwen3 Coder Next (TEE)",
+   "lab": "Qwen",
+   "created": 1770164101,
+   "firstSeen": "2026-12-26",
+   "major": false,
+   "inPrice": 0.11,
    "outPrice": 0.8,
    "context": 262144,
    "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per..."
@@ -4802,6 +4826,18 @@
    "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception..."
   },
   {
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+   "lab": "Qwen",
+   "created": 1759794476,
+   "firstSeen": "2026-12-26",
+   "major": false,
+   "inPrice": 0.17,
+   "outPrice": 0.65,
+   "context": 262144,
+   "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception..."
+  },
+  {
    "id": "z-ai/glm-4.6",
    "name": "Z.ai: GLM 4.6",
    "lab": "Z.ai",
@@ -5072,8 +5108,20 @@
    "created": 1753806965,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.1,
+   "inPrice": 0.09,
    "outPrice": 0.3,
+   "context": 262144,
+   "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and..."
+  },
+  {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+   "lab": "Qwen",
+   "created": 1753806965,
+   "firstSeen": "2026-12-26",
+   "major": false,
+   "inPrice": 0.1,
+   "outPrice": 0.32,
    "context": 262144,
    "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and..."
   },
@@ -5781,6 +5829,18 @@
    "firstSeen": "2026-10-24",
    "major": true,
    "inPrice": 0.029,
+   "outPrice": 0.03,
+   "context": 131072,
+   "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,..."
+  },
+  {
+   "id": "mistralai/mistral-nemo:tee",
+   "name": "Mistral: Mistral Nemo (TEE)",
+   "lab": "Mistral",
+   "created": 1721347200,
+   "firstSeen": "2026-12-26",
+   "major": false,
+   "inPrice": 0.03,
    "outPrice": 0.03,
    "context": 131072,
    "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,..."
