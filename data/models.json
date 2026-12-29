@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -272,8 +272,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.02,
-   "outPrice": 0.1,
+   "inPrice": 0.015,
+   "outPrice": 0.06,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -284,7 +284,7 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.023,
+   "inPrice": 0.038,
    "outPrice": 0.135,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
@@ -368,8 +368,8 @@
    "created": 1796350868,
    "firstSeen": "2026-12-04",
    "major": true,
-   "inPrice": 0.02,
-   "outPrice": 0.15,
+   "inPrice": 0.06,
+   "outPrice": 0.36,
    "context": 1048576,
    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
   },
@@ -464,8 +464,8 @@
    "created": 1796147413,
    "firstSeen": "2026-12-19",
    "major": false,
-   "inPrice": 0.5,
-   "outPrice": 1.337,
+   "inPrice": 0.489,
+   "outPrice": 1.467,
    "context": 1048576,
    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
   },
@@ -896,8 +896,8 @@
    "created": 1794261847,
    "firstSeen": "2026-11-13",
    "major": false,
-   "inPrice": 0.15,
-   "outPrice": 0.5,
+   "inPrice": 0.19,
+   "outPrice": 1.5,
    "context": 1048576,
    "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second..."
   },
@@ -1928,8 +1928,8 @@
    "created": 1789399150,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.02,
-   "outPrice": 0.1,
+   "inPrice": 0.015,
+   "outPrice": 0.06,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Flash family."
   },
@@ -3596,8 +3596,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.8587,
-   "outPrice": 1.5217,
+   "inPrice": 0.8789,
+   "outPrice": 1.5069,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3752,8 +3752,8 @@
    "created": 1775148486,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.2,
-   "outPrice": 0.4,
+   "inPrice": 0.103,
+   "outPrice": 0.173,
    "context": 262144,
    "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
   },
@@ -5144,8 +5144,8 @@
    "created": 1753119555,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.14,
-   "outPrice": 0.8,
+   "inPrice": 0.09,
+   "outPrice": 0.55,
    "context": 262144,
    "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,..."
   },
