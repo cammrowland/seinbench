@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -272,8 +272,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.015,
-   "outPrice": 0.06,
+   "inPrice": 0.15,
+   "outPrice": 0.6,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -284,8 +284,8 @@
    "created": 1797250980,
    "firstSeen": "2026-12-15",
    "major": false,
-   "inPrice": 0.038,
-   "outPrice": 0.135,
+   "inPrice": 0.05,
+   "outPrice": 0.15,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
   },
@@ -464,8 +464,8 @@
    "created": 1796147413,
    "firstSeen": "2026-12-19",
    "major": false,
-   "inPrice": 0.489,
-   "outPrice": 1.467,
+   "inPrice": 0.496,
+   "outPrice": 1.451,
    "context": 1048576,
    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
   },
@@ -788,8 +788,8 @@
    "created": 1794838706,
    "firstSeen": "2026-11-16",
    "major": false,
-   "inPrice": 0.035,
-   "outPrice": 0.1405,
+   "inPrice": 0.05,
+   "outPrice": 0.2,
    "context": 1048576,
    "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent..."
   },
@@ -1928,8 +1928,8 @@
    "created": 1789399150,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.015,
-   "outPrice": 0.06,
+   "inPrice": 0.15,
+   "outPrice": 0.6,
    "context": 1048576,
    "description": "This model always redirects to the latest model in the DeepSeek Flash family."
   },
@@ -2372,8 +2372,8 @@
    "created": 1787086655,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.45,
-   "outPrice": 2.0,
+   "inPrice": 0.0774,
+   "outPrice": 1.554,
    "context": 1048576,
    "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves..."
   },
@@ -3092,8 +3092,8 @@
    "created": 1781631930,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.62,
-   "outPrice": 2.42,
+   "inPrice": 0.065,
+   "outPrice": 5.2,
    "context": 1048576,
    "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,..."
   },
@@ -3596,8 +3596,8 @@
    "created": 1777000679,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.8789,
-   "outPrice": 1.5069,
+   "inPrice": 0.8991,
+   "outPrice": 1.7982,
    "context": 1048576,
    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
   },
@@ -3716,8 +3716,8 @@
    "created": 1775227989,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.0638,
-   "outPrice": 0.1913,
+   "inPrice": 0.0455,
+   "outPrice": 0.221,
    "context": 262144,
    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at..."
   },
@@ -3752,8 +3752,8 @@
    "created": 1775148486,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.103,
-   "outPrice": 0.173,
+   "inPrice": 0.087,
+   "outPrice": 0.146,
    "context": 262144,
    "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
   },
@@ -5072,8 +5072,8 @@
    "created": 1753806965,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.09,
-   "outPrice": 0.3,
+   "inPrice": 0.1,
+   "outPrice": 0.32,
    "context": 262144,
    "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and..."
   },
