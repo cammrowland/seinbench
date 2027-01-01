@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "models": [
+  {
+   "id": "river/river-1-base",
+   "name": "River: River-1 Base",
+   "lab": "river",
+   "created": 1798811598,
+   "firstSeen": "2027-01-01",
+   "major": false,
+   "inPrice": 1.0,
+   "outPrice": 5.0,
+   "context": 1048576,
+   "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow..."
+  },
   {
    "id": "moonshotai/kimi-k3.2-flash",
    "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -200,8 +212,8 @@
    "created": 1797522689,
    "firstSeen": "2026-12-17",
    "major": false,
-   "inPrice": 0.084,
-   "outPrice": 0.24,
+   "inPrice": 0.168,
+   "outPrice": 0.48,
    "context": 1048576,
    "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window..."
   },
@@ -212,8 +224,8 @@
    "created": 1797522689,
    "firstSeen": "2026-12-17",
    "major": false,
-   "inPrice": 0.042,
-   "outPrice": 0.12,
+   "inPrice": 0.084,
+   "outPrice": 0.24,
    "context": 1048576,
    "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a..."
   },
@@ -476,8 +488,8 @@
    "created": 1796147413,
    "firstSeen": "2026-12-19",
    "major": false,
-   "inPrice": 0.44,
-   "outPrice": 1.317,
+   "inPrice": 0.409,
+   "outPrice": 1.226,
    "context": 1048576,
    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
   },
@@ -2060,8 +2072,8 @@
    "created": 1789021285,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.24,
+   "inPrice": 0.13,
+   "outPrice": 0.59,
    "context": 1048576,
    "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
   },
@@ -2168,8 +2180,8 @@
    "created": 1788362056,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.825,
-   "outPrice": 4.125,
+   "inPrice": 1.65,
+   "outPrice": 8.25,
    "context": 1048576,
    "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning."
   },
@@ -2180,8 +2192,8 @@
    "created": 1788362056,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.375,
-   "outPrice": 1.875,
+   "inPrice": 0.75,
+   "outPrice": 3.75,
    "context": 1048576,
    "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning."
   },
@@ -2468,8 +2480,8 @@
    "created": 1786640581,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.75,
-   "outPrice": 3.75,
+   "inPrice": 1.5,
+   "outPrice": 7.5,
    "context": 1048576,
    "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step..."
   },
@@ -2480,8 +2492,8 @@
    "created": 1786640581,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.375,
-   "outPrice": 1.875,
+   "inPrice": 0.75,
+   "outPrice": 3.75,
    "context": 1048576,
    "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step..."
   },
@@ -2720,8 +2732,8 @@
    "created": 1784646733,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.75,
-   "outPrice": 3.75,
+   "inPrice": 1.5,
+   "outPrice": 7.5,
    "context": 1048576,
    "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and..."
   },
@@ -2732,8 +2744,8 @@
    "created": 1784646733,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.375,
-   "outPrice": 1.875,
+   "inPrice": 0.75,
+   "outPrice": 3.75,
    "context": 1048576,
    "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and..."
   },
@@ -3536,7 +3548,7 @@
    "created": 1777255064,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.45,
+   "inPrice": 0.32,
    "outPrice": 3.2,
    "context": 262144,
    "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs..."
@@ -3764,8 +3776,8 @@
    "created": 1775148486,
    "firstSeen": "2026-10-24",
    "major": true,
-   "inPrice": 0.079,
-   "outPrice": 0.132,
+   "inPrice": 0.029,
+   "outPrice": 0.049,
    "context": 262144,
    "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
   },
@@ -4076,8 +4088,8 @@
    "created": 1772053810,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.26,
-   "outPrice": 2.6,
+   "inPrice": 0.195,
+   "outPrice": 1.56,
    "context": 262144,
    "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of..."
   },
@@ -4736,8 +4748,8 @@
    "created": 1761752836,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.17,
-   "outPrice": 0.36,
+   "inPrice": 0.07,
+   "outPrice": 0.2,
    "context": 131072,
    "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust..."
   },
@@ -5384,8 +5396,8 @@
    "created": 1741905510,
    "firstSeen": "2026-10-24",
    "major": false,
-   "inPrice": 0.05,
-   "outPrice": 0.1,
+   "inPrice": 0.04,
+   "outPrice": 0.05,
    "context": 131072,
    "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,..."
   },
